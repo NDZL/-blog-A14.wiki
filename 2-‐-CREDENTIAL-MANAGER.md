@@ -9,6 +9,8 @@ Credential Manager offers several services to developers:
 - Federated sign-in solutions
 - Traditional username and password
 
-PASSKEYS
+**PASSKEYS**
 
 Passkeys are probably the most exciting feature in the new Credential Manager and are extensively covered in Google's blog post https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html 
+
+Passkeys are next-generation credential standard designed to replace traditional passwords. Passkeys leverage strong cryptographic techniques and biometric authentication to provide a more secure and user-friendly login experience. Credential Manager seamlessly integrates with passkeys, allowing users to create, store, and use passkeys across different apps and websites.
