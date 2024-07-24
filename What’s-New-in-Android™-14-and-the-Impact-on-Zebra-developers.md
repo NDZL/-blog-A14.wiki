@@ -1,9 +1,9 @@
 In this blog post, we’ll cover two main areas: features affecting all apps, and new features or changes applicable to apps targeting Android 14 specifically.
 All blog’s code tested on AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04.zip
 
-## Features Affecting All Apps
+# Features Affecting All Apps
 
-### Minimum Installable Target API (and view on Android’s Compatibility Framework Tools)
+## Minimum Installable Target API (and view on Android’s Compatibility Framework Tools)
 
 Level One of the significant changes in Android™14 is the introduction of a minimum installable target API level (23). This means that apps must target a certain API level to be installable on devices running Android 14. This change aims to improve the security and performance of apps, ensuring they use modern practices and APIs. By enforcing a minimum API level, Google aims to reduce the number of legacy apps that may not adhere to the latest security protocols and performance standards. There are also security reasons behind this rule. By enforcing a higher minimum target API level, Google ensures that apps leverage the latest improvements, reducing the risk of vulnerabilities and exploits. Finally, this helps reduce ecosystem fragmentation.
 Read Google’s documentation here https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level
