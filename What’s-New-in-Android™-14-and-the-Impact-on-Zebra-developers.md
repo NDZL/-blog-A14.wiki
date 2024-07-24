@@ -75,9 +75,9 @@ To clear the exception, you need to grant the Manifest permission FOREGROUND_SER
 Try it, and your app will be back on track! This tells you that when you upgrade your app to target API34, you’ll need to touch the Manifest.xml in the permissions section.
 
 Overall, the compatibility framework offers several advantages:
-•	Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
-•	Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you disable all targeted changes except the ones you want to test against.
-•	Manage toggles through adb. You can use adb commands to enable and disable the toggleable changes in your automated test environment.
-•	Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root cause in log output quickly.
+- Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
+- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you disable all targeted changes except the ones you want to test against.
+- Manage toggles through adb. You can use adb commands to enable and disable the toggleable changes in your automated test environment.
+- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root cause in log output quickly.
 
 Key Takeaway: To combat malware that often targets older Android versions, Android 14 raises the minimum installable target API level. Apps targeting API levels below 23 (Android 6.0) can no longer be installed on devices running Android 14. This move encourages developers to keep their apps up-to-date with the latest security and privacy practices, safeguarding users from potential threats. However, proper workarounds are provided for developing purposes to allow installation and testing. This change is a significant step towards improving the overall Android ecosystem for both users and developers.
