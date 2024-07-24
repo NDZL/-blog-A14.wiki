@@ -31,9 +31,7 @@ All blog’s code tested on AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04.zip
 
 <br>
 
-# Features Affecting All Apps
 
-<br>
 
 ## Minimum Installable Target API (and view on Android’s Compatibility Framework Tools)
 
