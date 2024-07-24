@@ -11,13 +11,13 @@ Credential Manager offers several services to developers:
 - Enhanced Autofill
 
 
-**PASSKEYS**
+**PASSKEYS** - 
 Passkeys are probably the most exciting feature in the new Credential Manager and are extensively covered in Google's blog post https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html 
 
 Passkeys are next-generation credential standard designed to replace traditional passwords. Passkeys leverage strong cryptographic techniques and biometric authentication to provide a more secure and user-friendly login experience. Credential Manager seamlessly integrates with passkeys, allowing users to create, store, and use passkeys across different apps and websites.
 
 
 
-**AUTOFILL**
+**AUTOFILL** - 
 The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can now better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces the need for users to enter their credentials manually.
 
