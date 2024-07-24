@@ -8,6 +8,8 @@ Credential Manager offers several services to developers:
 - Passkeys - which is based on the Fido Alliance industry-standard https://fidoalliance.org/how-fido-works/ and https://developer.android.com/identity/sign-in/credential-manager#about-passkeys
 - Federated sign-in solutions
 - Traditional username and password
+- Enhanced Autofill
+
 
 **PASSKEYS**
 
