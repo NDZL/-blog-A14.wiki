@@ -16,7 +16,8 @@ Passkeys are probably the most exciting feature in the new Credential Manager an
 
 Passkeys are next-generation credential standard designed to replace traditional passwords. Passkeys leverage strong cryptographic techniques and biometric authentication to provide a more secure and user-friendly login experience. Credential Manager seamlessly integrates with passkeys, allowing users to create, store, and use passkeys across different apps and websites.
 
-
+**FEDERATED SIGN-IN** - 
+TO BE DEVELOPED
 
 **AUTOFILL** - 
 The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can now better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces the need for users to enter their credentials manually.
