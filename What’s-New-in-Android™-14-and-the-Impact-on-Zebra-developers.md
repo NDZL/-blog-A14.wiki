@@ -37,8 +37,8 @@ All blog’s code tested on AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04.zip
 
 ## Minimum Installable Target API (and view on Android’s Compatibility Framework Tools)
 
-Level One of the significant changes in Android™14 is the introduction of a minimum installable target API level (23). This means that apps must target a certain API level to be installable on devices running Android 14. This change aims to improve the security and performance of apps, ensuring they use modern practices and APIs. By enforcing a minimum API level, Google aims to reduce the number of legacy apps that may not adhere to the latest security protocols and performance standards. There are also security reasons behind this rule. By enforcing a higher minimum target API level, Google ensures that apps leverage the latest improvements, reducing the risk of vulnerabilities and exploits. Finally, this helps reduce ecosystem fragmentation.
-Read Google’s documentation here https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level
+Level One of the significant changes in Android™14 is the introduction of a minimum installable target API level (23). This means that apps must target a certain API level to be installable on devices running Android 14. This change aims to improve the security and performance of apps, ensuring they use modern practices and APIs. By enforcing a minimum API level, Google aims to reduce the number of legacy apps that may not adhere to the latest security protocols and performance standards. There are also security reasons behind this rule. By enforcing a higher minimum target API level, Google ensures that apps leverage the latest improvements, reducing the risk of vulnerabilities and exploits. Finally, this helps minimize ecosystem fragmentation.
+Read Google’s documentation here: https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level
 And here is what I found when I challenged this new requirement.
 Manually installing the app via adb 
  
@@ -51,16 +51,16 @@ or tapping on the APK file
 
 persistently fails.
 
-However, using the debug tools (either through Android Studio or adb) the task can be achieved 
+However, the task can be achieved using the debug tools (either through Android Studio or adb). 
 
 ![image](https://github.com/user-attachments/assets/b081ff40-ee1e-45be-b7e0-a28adbf1dc0b)
 
-The disclaimer above gets displayed 2 times after installation and every time after the app’s storage is depleted.
+The disclaimer above is displayed two times after installation and every time after the app’s storage is depleted.
 
 ![image](https://github.com/user-attachments/assets/82ad4dd9-f2f6-4476-8b61-cdfb0b80dc94)
 
  
-Furthermore, if Play Protect is enabled, you might also see this prompt (documented here https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning)
+Furthermore, if Play Protect is enabled, you might also see this prompt (documented here: https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning)
 
 ![image](https://github.com/user-attachments/assets/e0f863d5-2751-46e3-a800-c7c5015ca8e2)
 
@@ -68,27 +68,27 @@ Furthermore, if Play Protect is enabled, you might also see this prompt (documen
 Implications for Developers and Best Practices
 Compatibility: Developers need to ensure their apps are compatible with Android 14. This may involve updating existing code, using compatibility libraries, or providing alternative implementations for older Android versions.
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
-and also here specifically for Android 14 https://developer.android.com/about/versions/14/reference/compat-framework-changes 
+and also here specifically for Android 14: https://developer.android.com/about/versions/14/reference/compat-framework-changes 
 
 Note that updating a library or application's 
 •	compileSdk (which allows newer APIs to be used) can be done separately from updating
-•	targetSdk (which opts the app in to new runtime behavior) and
+•	targetSdk (which opts the app into new runtime behavior) and
 •	minSdk (which determines which devices the app can be installed on
 
 For instance, let’s exercise the permission type for FGS in Android 14. When targeting API 34+, this feature requires that the app Manifest holds a specific permission type.
 
-To test how your app would behave when you upgrade it to target API level 34, do the following
+Please do the following to see how your app will be good when you upgrade it to target API level 34.
 -	start running your app (which targets, e.g., API 29) as it is on Android 14, and look at the Logcat. Everything runs smoothly, even if the FSG type has no specific permission declared
  
     ![image](https://github.com/user-attachments/assets/a06f272b-281b-4c85-bdcb-d078106eb1ae)
 
 
--	Then enable the specific feature through the Developer Options / App Compatibility Changes toggle “FGS_TYPE_PERMISSION_CHANGE_ID”. 
+-	Then enable the specific feature through the Developer Options / App Compatibility Changes toggle “FGS_TYPE_PERMISSION_CHANGE_ID.” 
     
      ![image](https://github.com/user-attachments/assets/d781d611-9dd2-43c7-bc4f-1b1c94e147c0)
 
  
-Again, run the app and look at the Logcat.
+Again, you can just run the app and look at the Logcat.
 You’ll get an exception!
 
 ![image](https://github.com/user-attachments/assets/1760e940-27b4-44ef-9ec2-ccd050480e95)
@@ -97,7 +97,7 @@ You’ll get an exception!
 
  
 
-To clear the exception, you need to grant the Manifest permission FOREGROUND_SERVICE_MEDIA_PLAYBACK explicitly
+To clear the exception, explicitly grant the Manifest permission FOREGROUND_SERVICE_MEDIA_PLAYBACK.
 
 ![image](https://github.com/user-attachments/assets/821c24e4-0b52-4a72-864e-12a62aa1ebf3)
 
@@ -106,9 +106,9 @@ Try it, and your app will be back on track! This tells you that when you upgrade
 
 Overall, the compatibility framework offers several advantages:
 - Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
-- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you disable all targeted changes except the ones you want to test against.
-- Manage toggles through adb. You can use adb commands to enable and disable the toggleable changes in your automated test environment.
-- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root cause in log output quickly.
+- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
+- Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
+- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root causes in the log output quickly.
 
 Key Takeaway: To combat malware that often targets older Android versions, Android 14 raises the minimum installable target API level: users are prevented from installing apps targeting API levels below 23 according to the standard workflow. However, proper workarounds are provided for developing purposes to allow installation and testing. Also, on devices upgrading to Android 14, apps with a targetSdkVersion lower than 23 will remain installed. 
 This move encourages developers to keep their apps up-to-date with the latest security and privacy practices, safeguarding users from potential threats. This change is a significant step towards improving the overall Android ecosystem for users and developers.
