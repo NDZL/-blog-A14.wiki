@@ -22,3 +22,4 @@ TO BE DEVELOPED
 **AUTOFILL** - 
 The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can now better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces the need for users to enter their credentials manually.
 
+Credential Manager in Android 14 marks a significant step towards a _passwordless_ future, offering users a more secure, convenient, and user-friendly way to manage their credentials. Developers are encouraged to leverage these new features to enhance their apps and provide a seamless login experience for their users.
