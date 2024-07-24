@@ -1,5 +1,12 @@
-In this blog post, we’ll cover two main areas: features affecting all apps, and new features or changes applicable to apps targeting Android 14 specifically.
+
+
+# Table Of Content
+
+- [Minimum installable target API level](https://github.com/NDZL/-blog-A14/wiki/What%E2%80%99s-New-in-Android%E2%84%A2-14-and-the-Impact-on-Zebra-developers#minimum-installable-target-api-and-view-on-androids-compatibility-framework-tools)
+
 All blog’s code tested on AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04.zip
+
+<br>
 
 # Features Affecting All Apps
 
