@@ -31,6 +31,7 @@ The key actions are
 - Create an instance of the CredentialManager
 - Submit a password creation request by calling the createCredential method
 - Manage exceptions, e.g. the user cancelling the request or if it fails
+
 Be mindful that the `createCredential` function is of _suspend_ type, so it needs to be called from inside a coroutine scope.
 
 **PASSKEYS** - 
