@@ -21,6 +21,11 @@ So, in Kotlin gradle, ensure to include these two libraries
 
 ![image](https://github.com/user-attachments/assets/2c5ce205-d393-483c-87a2-9d7de91709f0)
 
+And if in doubt when prompted about what version to import, choose the one with the @1.2.2 inside
+
+![image](https://github.com/user-attachments/assets/15e2b02c-c6ca-463a-8728-c9f6d14eae3d)
+
+
 Add this code when you need to _save_ new credentials
 
 ![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
