@@ -5,11 +5,31 @@ Android 14 introduces a revamped [Credential Manager](https://developer.android.
 It has been designed to support back Android 4.4 (API level 19) devices through a [Jetpack Library](https://developer.android.com/training/sign-in/passkeys) using Google Play services.
 
 Credential Manager offers several services to developers:
+- Traditional username and password
 - Passkeys - which is based on the Fido Alliance industry-standard https://fidoalliance.org/how-fido-works/ and https://developer.android.com/identity/sign-in/credential-manager#about-passkeys
 - Federated sign-in solutions
-- Traditional username and password
 - Enhanced Autofill
 
+**USERNAME AND PASSWORDS** - It's easier to manage usernames and passwords through the Credential Manager and I'm sharing the next lines the code you need to learn.
+First, import the right libs into your project. At the time of writing, Credential Manager v1.2.2 was the latest stable version available.
+
+So, in Kotlin gradle, ensure to include these two libraries
+
+![image](https://github.com/user-attachments/assets/fc5fa411-4321-485a-8fa5-84ac1b7b353f)
+
+![image](https://github.com/user-attachments/assets/2c5ce205-d393-483c-87a2-9d7de91709f0)
+
+Add this code when you need to _save _new credentials
+
+![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
+
+Such code is also available on Github https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
+
+The key actions are
+- Create an instance of the CredentialManager
+- Submit a password creation request by calling the createCredential method
+- Manage exceptions, e.g. the user cancelling the request or if it fails
+Be mindful that the `createCredential` function is of _suspend_ type, so it needs to be called from inside a coroutine scope.
 
 **PASSKEYS** - 
 Passkeys are probably the most exciting feature in the new Credential Manager and are extensively covered in Google's blog post https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html 
@@ -19,13 +39,12 @@ Passkeys are next-generation credential standard designed to replace traditional
 Passkeys are a safer and easier replacement for passwords. With passkeys, users can sign in to apps and websites using a biometric sensor (such as a fingerprint or facial recognition), PIN, or pattern. This provides a seamless sign-in experience, freeing your users from having to remember usernames or passwords.
 
 Passkeys rely on WebAuthn (Web Authentication), a standard jointly developed by the FIDO Alliance and the World Wide Web Consortium (W3C). WebAuthn uses public-key cryptography to authenticate the user. The website or app the user is signing into can see and store the public key but never the private one. The private key is kept secret and safe. And because the key is unique and tied to the website or app, passkeys are un-phishable, adding further security.
-
 Credential Manager allows users to create passkeys and store them in [Google Password Manager](https://support.google.com/accounts/answer/6208650).
 
 **FEDERATED SIGN-IN** - 
 TO BE DEVELOPED
 
 **AUTOFILL** - 
-The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can now better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces the need for users to enter their credentials manually.
+The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces users' need to manually enter their credentials.
 
 Credential Manager in Android 14 marks a significant step towards a _passwordless_ future, offering users a more secure, convenient, and user-friendly way to manage their credentials. Developers are encouraged to leverage these new features to enhance their apps and provide a seamless login experience for their users.
