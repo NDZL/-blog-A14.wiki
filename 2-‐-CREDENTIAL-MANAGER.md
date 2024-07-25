@@ -55,6 +55,20 @@ So, to remove the exception just added to the Password Manager, you need to visi
 ![image](https://github.com/user-attachments/assets/8330caef-6839-4ebb-88d8-dcfd76f054f1)
 
 
+And what if no Google Account is set on the device? Sadly, you get this error message.
+`“CreateCredentialException During save password, found password failure response from one tap 16: [28434] Cannot find an eligible account.”`
+
+Finally, to retrieve a saved password, used this code
+
+![image](https://github.com/user-attachments/assets/6bb52c86-8459-44c7-bd39-6fd39cd63230)
+
+- The Credential Manager instance must already exist or needs to be created as in the save case
+- Then define the GetCredentialOptions
+- Eventually, call the `credentialManager.getCredential`
+    - It returns an ojbect structured like this
+     `get result android.credentials.TYPE_PASSWORD_CREDENTIAL Bundle[{androidx.credentials.BUNDLE_KEY_ID=ndzl, androidx.credentials.BUNDLE_KEY_PASSWORD=Zebra123}]`
+
+
 **PASSKEYS** - 
 Passkeys are probably the most exciting feature in the new Credential Manager and are extensively covered in Google's blog post https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html 
 
