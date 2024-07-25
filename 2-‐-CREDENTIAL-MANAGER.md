@@ -52,8 +52,7 @@ com.ndzl.a14challenger               D  CreateCredentialException During save pa
 So, to remove the exception just added to the Password Manager, you need to visit
 
 `Settings / Passwords and Accounts / Autofill service / Google Password Manager / Settings icon:`
-![image](https://github.com/user-attachments/assets/8330caef-6839-4ebb-88d8-dcfd76f054f1)
-
+![image](https://github.com/user-attachments/assets/47fb5f3d-0006-40ae-9940-88a4d73037cf)
 
 And what if no Google Account is set on the device? Sadly, you get this error message.
 `“CreateCredentialException During save password, found password failure response from one tap 16: [28434] Cannot find an eligible account.”`
