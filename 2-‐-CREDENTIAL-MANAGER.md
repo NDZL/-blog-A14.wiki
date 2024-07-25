@@ -39,6 +39,20 @@ The key actions are
 
 Be mindful that the `createCredential` function is of _suspend_ type, so it needs to be called from inside a coroutine scope.
 
+And here is what you'll get
+![image](https://github.com/user-attachments/assets/60491836-13e1-4962-a8d1-809629f62caa)
+
+Should the user reject the Save action by pressing 'Never', an exception is returned
+
+`Exception handling
+com.ndzl.a14challenger               D  CreateCredentialException During save password, found password failure response from one tap 16: [28435] The save prompt is disabled for the current app. To restore, remove this app from the "Never save" list in the Smart Lock for Passwords settings for all accounts on this device.
+`
+So, to remove the exception just added to the Password Manager, you need to visit
+
+`Settings / Passwords and Accounts / Autofill service / Google Password Manager / Settings icon:`
+![image](https://github.com/user-attachments/assets/8330caef-6839-4ebb-88d8-dcfd76f054f1)
+
+
 **PASSKEYS** - 
 Passkeys are probably the most exciting feature in the new Credential Manager and are extensively covered in Google's blog post https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html 
 
