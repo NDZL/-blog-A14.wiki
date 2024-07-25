@@ -21,7 +21,7 @@ So, in Kotlin gradle, ensure to include these two libraries
 
 ![image](https://github.com/user-attachments/assets/2c5ce205-d393-483c-87a2-9d7de91709f0)
 
-Add this code when you need to _save _new credentials
+Add this code when you need to _save_ new credentials
 
 ![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
 
