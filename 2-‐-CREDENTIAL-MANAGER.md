@@ -10,8 +10,10 @@ Credential Manager offers several services to developers:
 - Federated sign-in solutions
 - Enhanced Autofill
 
-**USERNAME AND PASSWORDS** - It's easier to manage usernames and passwords through the Credential Manager and I'm sharing the next lines the code you need to learn.
-First, import the right libs into your project. At the time of writing, Credential Manager v1.2.2 was the latest stable version available.
+**USERNAME AND PASSWORDS**—The Credential Manager makes it easier to manage usernames and passwords, and I'm sharing the following lines of code so you can learn how it works.
+First, import the correct libs into your project. 
+
+At the time of writing, Credential Manager v1.2.2 was the latest stable version available.
 
 So, in Kotlin gradle, ensure to include these two libraries
 
