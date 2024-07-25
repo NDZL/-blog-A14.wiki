@@ -1,3 +1,5 @@
+<br>
+
 ## Credential Manager
 
 Android 14 introduces a revamped [Credential Manager](https://developer.android.com/about/versions/14/features#credential-manager), providing a more secure and user-friendly way for apps to handle user credentials. This unified system simplifies authentication flows and improves security by storing credentials in a protected environment. The Credential Manager can now handle different types of credentials, such as passwords and federated login tokens, by providing a consistent interface for developers. The Credential Manager aims to improve security by encouraging more robust, more secure authentication methods and reducing the reliance on passwords. Please remember that Credential Manager is part of Play Services.
@@ -30,7 +32,9 @@ Add this code when you need to **_save_** new credentials.
 
 ![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
 
-Such code is also available on GitHub https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
+Such code is also available on GitHub
+
+https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
 
 The key actions are
 - Create an instance of the CredentialManager
@@ -52,6 +56,7 @@ com.ndzl.a14challenger               D  CreateCredentialException During save pa
 So, to remove the exception just added to the Password Manager, you need to visit
 
 `Settings / Passwords and Accounts / Autofill service / Google Password Manager / Settings icon:`
+
 ![image](https://github.com/user-attachments/assets/47fb5f3d-0006-40ae-9940-88a4d73037cf)
 
 And what if no Google Account is set on the device? Sadly, you get this error message.
@@ -65,6 +70,7 @@ Finally, to **_retrieve_** a saved password, use this code
 - Then define the GetCredentialOptions
 - Eventually, call the `credentialManager.getCredential`
     - It returns an object structured like this
+
      `get result android.credentials.TYPE_PASSWORD_CREDENTIAL Bundle[{androidx.credentials.BUNDLE_KEY_ID=ndzl, androidx.credentials.BUNDLE_KEY_PASSWORD=Zebra123}]`
 
 
