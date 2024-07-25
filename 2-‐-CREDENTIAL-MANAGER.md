@@ -78,7 +78,7 @@ Passkeys are a safer and easier replacement for passwords. With passkeys, users 
 Passkeys rely on WebAuthn (Web Authentication), a standard jointly developed by the FIDO Alliance and the World Wide Web Consortium (W3C). WebAuthn uses public-key cryptography to authenticate the user. The website or app the user is signing into can see and store the public key but never the private one. The private key is kept secret and safe. And because the key is unique and tied to the website or app, passkeys are un-phishable, adding further security.
 Credential Manager allows users to create passkeys and store them in [Google Password Manager](https://support.google.com/accounts/answer/6208650).
 
-**FEDERATED SIGN-IN** - To start working with Federated Sign-in, refer to XXXX
+**FEDERATED SIGN-IN** - To start working with Federated Sign-in, I found this useful https://medium.com/androidbytesensei/integrate-credential-manager-with-signin-with-google-5680762cec06
 
 Here, I did some experimenting with it.
 
