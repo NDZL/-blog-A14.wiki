@@ -1,6 +1,6 @@
 ## Credential Manager
 
-Android 14 introduces a revamped [Credential Manager](https://developer.android.com/about/versions/14/features#credential-manager), providing a more secure and user-friendly way for apps to handle user credentials. This unified system simplifies authentication flows and improves security by storing credentials in a protected environment. The Credential Manager can now handle different types of credentials, such as passwords and federated login tokens, by providing a consistent interface for developers. The Credential Manager aims to improve security by encouraging stronger, more secure authentication methods and reducing the reliance on passwords. Recall that Credential Manager is part of Play Services.
+Android 14 introduces a revamped [Credential Manager](https://developer.android.com/about/versions/14/features#credential-manager), providing a more secure and user-friendly way for apps to handle user credentials. This unified system simplifies authentication flows and improves security by storing credentials in a protected environment. The Credential Manager can now handle different types of credentials, such as passwords and federated login tokens, by providing a consistent interface for developers. The Credential Manager aims to improve security by encouraging more robust, more secure authentication methods and reducing the reliance on passwords. Please remember that Credential Manager is part of Play Services.
 
 It has been designed to support back Android 4.4 (API level 19) devices through a [Jetpack Library](https://developer.android.com/training/sign-in/passkeys) using Google Play services.
 
@@ -11,11 +11,11 @@ Credential Manager offers several services to developers:
 - Enhanced Autofill
 
 **USERNAME AND PASSWORDS**—The Credential Manager makes it easier to manage usernames and passwords, and I'm sharing the following lines of code so you can learn how it works.
-First, import the correct libs into your project. 
+First, could you import the correct libs into your project? 
 
 At the time of writing, Credential Manager v1.2.2 was the latest stable version available.
 
-So, in Kotlin gradle, ensure to include these two libraries
+So, in Kotlin gradle, ensure to include these two libraries.
 
 ![image](https://github.com/user-attachments/assets/fc5fa411-4321-485a-8fa5-84ac1b7b353f)
 
@@ -26,16 +26,16 @@ And if in doubt when prompted about what version to import, choose the one with 
 ![image](https://github.com/user-attachments/assets/15e2b02c-c6ca-463a-8728-c9f6d14eae3d)
 
 
-Add this code when you need to **_save_** new credentials
+Add this code when you need to **_save_** new credentials.
 
 ![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
 
-Such code is also available on Github https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
+Such code is also available on GitHub https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
 
 The key actions are
 - Create an instance of the CredentialManager
 - Submit a password creation request by calling the createCredential method
-- Manage exceptions, e.g. the user canceling the request or if it fails
+- Manage exceptions, e.g., the user canceling the request or if it fails
 
 Be mindful that the `createCredential` function is of _suspend_ type, so it needs to be called from inside a coroutine scope.
 
@@ -44,7 +44,7 @@ And here is what you'll get
 ![image](https://github.com/user-attachments/assets/daeba067-a990-4463-aa2f-4123ec20860b)
 
 
-Should the user reject the Save action by pressing 'Never', an exception is returned
+Should the user reject the Save action by pressing 'Never,' an exception is returned.
 
 `Exception handling
 com.ndzl.a14challenger               D  CreateCredentialException During save password, found password failure response from one tap 16: [28435] The save prompt is disabled for the current app. To restore, remove this app from the "Never save" list in the Smart Lock for Passwords settings for all accounts on this device.
@@ -64,7 +64,7 @@ Finally, to **_retrieve_** a saved password, use this code
 - The Credential Manager instance must already exist or needs to be created as in the save case
 - Then define the GetCredentialOptions
 - Eventually, call the `credentialManager.getCredential`
-    - It returns an ojbect structured like this
+    - It returns an object structured like this
      `get result android.credentials.TYPE_PASSWORD_CREDENTIAL Bundle[{androidx.credentials.BUNDLE_KEY_ID=ndzl, androidx.credentials.BUNDLE_KEY_PASSWORD=Zebra123}]`
 
 
