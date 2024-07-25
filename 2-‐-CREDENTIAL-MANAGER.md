@@ -35,12 +35,14 @@ Such code is also available on Github https://github.com/NDZL/A14-CHALLENGER/blo
 The key actions are
 - Create an instance of the CredentialManager
 - Submit a password creation request by calling the createCredential method
-- Manage exceptions, e.g. the user cancelling the request or if it fails
+- Manage exceptions, e.g. the user canceling the request or if it fails
 
 Be mindful that the `createCredential` function is of _suspend_ type, so it needs to be called from inside a coroutine scope.
 
 And here is what you'll get
-![image](https://github.com/user-attachments/assets/60491836-13e1-4962-a8d1-809629f62caa)
+
+![image](https://github.com/user-attachments/assets/daeba067-a990-4463-aa2f-4123ec20860b)
+
 
 Should the user reject the Save action by pressing 'Never', an exception is returned
 
