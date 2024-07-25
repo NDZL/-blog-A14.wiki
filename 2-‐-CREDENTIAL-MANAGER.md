@@ -58,7 +58,7 @@ So, to remove the exception just added to the Password Manager, you need to visi
 And what if no Google Account is set on the device? Sadly, you get this error message.
 `“CreateCredentialException During save password, found password failure response from one tap 16: [28434] Cannot find an eligible account.”`
 
-Finally, to retrieve a saved password, used this code
+Finally, to **_retrieve_** a saved password, use this code
 
 ![image](https://github.com/user-attachments/assets/6bb52c86-8459-44c7-bd39-6fd39cd63230)
 
