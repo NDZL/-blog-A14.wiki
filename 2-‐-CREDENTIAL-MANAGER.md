@@ -78,8 +78,27 @@ Passkeys are a safer and easier replacement for passwords. With passkeys, users 
 Passkeys rely on WebAuthn (Web Authentication), a standard jointly developed by the FIDO Alliance and the World Wide Web Consortium (W3C). WebAuthn uses public-key cryptography to authenticate the user. The website or app the user is signing into can see and store the public key but never the private one. The private key is kept secret and safe. And because the key is unique and tied to the website or app, passkeys are un-phishable, adding further security.
 Credential Manager allows users to create passkeys and store them in [Google Password Manager](https://support.google.com/accounts/answer/6208650).
 
-**FEDERATED SIGN-IN** - 
-TO BE DEVELOPED
+**FEDERATED SIGN-IN** - To start working with Federated Sign-in, refer to XXXX
+
+Here, I did some experimenting with it.
+
+- The sample code to refer to is https://github.com/NDZL/A14-CHALLENGER/blob/6a2fb9a2287001b397f3b9d86b7b2a60ef6b0d48/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L133
+- A key point about this method is to get a `setServerClientId`, which sits in the Google Cloud Console
+  - For this, you need to set up a cloud project and the related Credentials, specifically linked to your Android app and its signing certificate.
+    
+![image](https://github.com/user-attachments/assets/64147d83-e08c-4f2f-b357-46cd4af224b8)
+
+  - If you are using Android's debug certificate, get the SHA1 signature with this command from the project console ` ./gradlew signingReport  `
+  - for a production keystore, use 'keytool -keystore <path-to-debug-or-production-keystore> -list -v'
+
+- with that information, Google Cloud creates a ClientID for Android, and that's the string you need to paste in the Kotlin code
+- the same credentials must be used to log in as a Google Account in the Android device
+
+With the proper setup in place, your sign-in workflow starts with this prompt
+
+![image](https://github.com/user-attachments/assets/e2c5db96-0bfb-4003-9dbf-a02feec71275)
+
+
 
 **AUTOFILL** - 
 The autofill experience in Android 14 receives notable improvements, making it more intelligent and context-aware. Credential Manager can better identify login fields and suggest relevant credentials based on the current app or website. This streamlines the login process and reduces users' need to manually enter their credentials.
