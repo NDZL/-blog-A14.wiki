@@ -7,12 +7,12 @@ It's worth noting that Zebra provided Administrators with a way to prevent scree
 Specific Use Cases: The new onScreenshotTaken() API provides a secure and controlled mechanism for apps that require screenshot detection within their bounds. 
 
 Examples
--1) My app detects a screenshot taken manually by pressing the power button and the volume down
+- My app detects a screenshot taken manually by pressing the power button and the volume down
     
     ![image](https://github.com/user-attachments/assets/038d2f87-4df9-4806-8cb0-6ed8bcc98968)
 
     To achieve that, I implemented the `registerScreenCaptureCallback(mainExecutor, screenCaptureCallback)` based on `val screenCaptureCallback = Activity.ScreenCaptureCallback`
 
--2) I also tried capturing the screens content via Media Projection. In that case, the app is **not **notified of the screens taken.
+- I also tried capturing the screens content via Media Projection. In that case, the app is **not **notified of the screens taken.
 
 The changes to screenshot detection in Android 14 prioritize user privacy and security by restricting general screenshot monitoring. Developers must adapt their strategies for handling sensitive content and leverage the new onScreenshotTaken() API for specific use cases within their app's bounds. 
