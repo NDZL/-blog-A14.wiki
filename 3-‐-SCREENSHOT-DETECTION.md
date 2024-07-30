@@ -7,7 +7,7 @@ It's worth noting that Zebra provided Administrators with a way to prevent scree
 Specific Use Cases: The new onScreenshotTaken() API provides a secure and controlled mechanism for apps that require screenshot detection within their bounds. 
 
 Examples
-- My app detects a screenshot taken manually by pressing the power button and the volume down
+- My app detects a screenshot taken **manually** by pressing the power button and the volume down
     
     ![image](https://github.com/user-attachments/assets/038d2f87-4df9-4806-8cb0-6ed8bcc98968)
 
@@ -16,7 +16,7 @@ Examples
     Note that the toast message is managed directly by the OS. Find the source code about this feature here [https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L260](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L260)
 
 
-- I also tried capturing the screen content via Media Projection (button 'TAKE SCREENSHOT' of the sample app). In that case, the app is **not** notified of the screens taken.
+I also tried capturing the screen content via Media Projection (the sample app's button 'TAKE SCREENSHOT'). In that case, the app is not notified of the screens taken.
 
     See the code using Media Projection here [https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53)
 
