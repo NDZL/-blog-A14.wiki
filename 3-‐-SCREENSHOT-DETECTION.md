@@ -4,15 +4,15 @@ Specific Use Cases Allowed: While general screenshot detection is restricted, An
 
 It's worth noting that Zebra provided Administrators with a way to prevent screenshots starting with Mx5.0. See [https://techdocs.zebra.com/stagenow/2-4/csp/display/#screen-shot-enabledisable](https://techdocs.zebra.com/stagenow/2-4/csp/display/#screen-shot-enabledisable) if you need to extended the Android 14 feature about screenshot limitation to previous platforms.
 
-Implications for Developers: Developers who previously relied on general screenshot detection for functionalities like preventing screenshots of sensitive content need to explore alternative approaches. These may include: 
+Implications for Developers: Developers who previously relied on general screenshot detection for functionalities like preventing screenshots of sensitive content need to explore alternative approaches. ~~These may include: **~~
 
-- Using DRM (Digital Rights Management) solutions for content protection. 
+~~**- Using DRM (Digital Rights Management) solutions for content protection. **~~
 
-- Implementing overlay techniques to obscure sensitive information. 
+**- Implementing overlay techniques to obscure sensitive information. **
 
-- Providing clear warnings and disclaimers about screenshot restrictions. 
+~~**- Providing clear warnings and disclaimers about screenshot restrictions. **~~
 
-Specific Use Cases: The new onScreenshotTaken() API provides a secure and controlled mechanism for apps that require screenshot detection within their own bounds. 
+Specific Use Cases: The new onScreenshotTaken() API provides a secure and controlled mechanism for apps that require screenshot detection within their bounds. 
 
 Code Example (Detecting Screenshots within App Bounds): 
 
