@@ -13,6 +13,6 @@ Examples
 
     To achieve that, I implemented the `registerScreenCaptureCallback(mainExecutor, screenCaptureCallback)` based on `val screenCaptureCallback = Activity.ScreenCaptureCallback`
 
-- I also tried capturing the screens content via Media Projection. In that case, the app is **not **notified of the screens taken.
+I also tried capturing the screen content via Media Projection. In that case, the app is not notified of the screens taken.
 
 The changes to screenshot detection in Android 14 prioritize user privacy and security by restricting general screenshot monitoring. Developers must adapt their strategies for handling sensitive content and leverage the new onScreenshotTaken() API for specific use cases within their app's bounds. 
