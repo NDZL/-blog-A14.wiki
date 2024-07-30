@@ -1,0 +1,1 @@
+A privacy-preserving API that invokes a callback and displays a toast message when the user takes a screenshot while an app activity is visible.
