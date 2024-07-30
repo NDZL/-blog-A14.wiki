@@ -8,7 +8,6 @@ Specific Use Cases: The new onScreenshotTaken() API provides a secure and contro
 
 Examples
 -1) My app detects a screenshot taken manually by pressing the power button and the volume down
-
     
     ![image](https://github.com/user-attachments/assets/038d2f87-4df9-4806-8cb0-6ed8bcc98968)
 
