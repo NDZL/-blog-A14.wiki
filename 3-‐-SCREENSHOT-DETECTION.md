@@ -21,3 +21,6 @@ Examples
     See the code using Media Projection here [https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53)
 
 The changes to screenshot detection in Android 14 prioritize user privacy and security by restricting general screenshot monitoring. Developers must adapt their strategies for handling sensitive content and leverage the new onScreenshotTaken() API for specific use cases within their app's bounds. 
+Finally, to prevent taking screenshots at all, use this command
+
+`activity.getWindow().setFlags(LayoutParams.FLAG_SECURE, LayoutParams.FLAG_SECURE)`
