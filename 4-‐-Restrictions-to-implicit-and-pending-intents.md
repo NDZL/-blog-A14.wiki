@@ -1,3 +1,8 @@
+
+<br>
+
+## Restrictions to implicit and pending intents
+
 Android 14 places additional restrictions on implicit and pending intents. Implicit intents, which do not specify a particular component, can now only be sent to components that are explicitly declared to handle them. This change improves security by ensuring that intents are not inadvertently sent to unintended recipients. Pending intents, which allow future operations to be executed on behalf of an app, also face tighter restrictions to prevent misuse and potential security vulnerabilities. 
 
 In Android 14, Google introduces significant restrictions to using implicit and pending intents to enhance app security and user privacy. These restrictions limit how apps can interact with each other and access sensitive information through intents. Key Changes: 
