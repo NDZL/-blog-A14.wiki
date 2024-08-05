@@ -4,13 +4,13 @@
 
 SECURITY FEATURES AFFECTING ALL APPS
 
-- [Minimum installable target API level](https://github.com/NDZL/-blog-A14/wiki/What%E2%80%99s-New-in-Android%E2%84%A2-14-and-the-Impact-on-Zebra-developers#minimum-installable-target-api-and-view-on-androids-compatibility-framework-tools)
+- [Minimum installable target API level](#mintargetapi)
 
 SECURITY FEATURES AFFECTING APPS TARGETING API LEVEL 34+
 
-- Credential Manager
-- Screenshot detection
-- Restrictions to implicit and pending intents
+- [Credential Manager](#credman)
+- [Screenshot detection](#screendetect)
+- [Restrictions to implicit and pending intents](#intentrestrict)
 - Additional restrictions on starting activities from the background
 
 PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS
