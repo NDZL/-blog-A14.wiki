@@ -31,9 +31,10 @@ To further enhance user experience and security, Android 14 imposes additional r
 
 This builds upon previous Android versions that aimed to limit disruptive background activity and enhance the user experience. The new restrictions in Android 14 make it even more challenging for apps to launch activities without direct user interaction. 
 
-How do we deal with this new restriction?
+The [Android documentation](https://developer.android.com/about/versions/14/behavior-changes-14#background-activity-restrictions) helps clarifying two cases when launching from the background is allowed under the new rules.
 
-Start with Foreground Services: Apps targeting Android 14 that attempt to start an activity from the background must now run a foreground service. This means the app needs to provide a persistent notification to the user, clearly indicating that it's performing an ongoing operation. There are exceptions, however: the system generally allows starting an activity if it's directly initiated by a user action, such as tapping a notification or interacting with an app widget.
+Also, see this [doc page](https://developer.android.com/guide/components/activities/background-starts).
+
 
 
 
