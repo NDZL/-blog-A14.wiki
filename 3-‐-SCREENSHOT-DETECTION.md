@@ -1,6 +1,8 @@
 
 <br>
 
+<a name="screendetect"></a>
+
 ## Screenshot Detection
 
 In Android 14, Google introduced a significant change in how apps can detect screenshots being taken on the device. Previously, apps could broadly monitor for screenshots using the ACTION_USER_PRESENT broadcast. However, in Android 14, this capability is restricted to enhance user privacy and security. This change aims to prevent apps from indiscriminately tracking user activity and potentially compromising sensitive information captured in screenshots. This privacy-preserving API invokes a callback and displays a toast message when the user takes a screenshot while an app activity is visible. The backgrounds are explained here [https://developer.android.com/about/versions/14/features/screenshot-detection](https://developer.android.com/about/versions/14/features/screenshot-detection)
