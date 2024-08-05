@@ -27,7 +27,7 @@ This restriction prevents malicious apps from forcefully terminating other apps'
 
 ### ADDITIONAL RESTRICTIONS
 
-To further enhance user experience and security, Android 14 imposes additional restrictions on starting activities from the background. Apps must request explicit user permission or meet specific criteria to launch activities while in the background. This change prevents apps from disrupting the user with unexpected activity launches and ensures that background activities do not interfere with the user’s current task. 
+To further enhance user experience and security, Android 14 imposes additional restrictions on starting activities from the background. Apps must meet specific criteria to launch activities while in the background. This change prevents apps from disrupting the user with unexpected activity launches and ensures that background activities do not interfere with the user’s current task. 
 
 This builds upon previous Android versions that aimed to limit disruptive background activity and enhance the user experience. The new restrictions in Android 14 make it even more challenging for apps to launch activities without direct user interaction. 
 
