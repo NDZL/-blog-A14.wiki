@@ -21,13 +21,20 @@ Developers are advised to use WorkManager or JobScheduler to schedule background
 
 ### KILLING OWN PROCESSES
 
-A
-B
-C
+To enhance security and system stability, Android 14 restricts apps to only killing their background processes. In previous versions, apps could kill processes of other apps, which could lead to instability and security risks. This change ensures that apps are more sandboxed and that no app can interfere with the operations of another, thereby improving overall system reliability. This means an app can no longer terminate processes belonging to other apps, even if it previously had the necessary permissions.
+
+This restriction prevents malicious apps from forcefully terminating other apps' processes, which could lead to data loss, instability, or denial-of-service attacks. It also improves system stability by limiting an app's ability to interfere with other apps' processes. 
 
 ### ADDITIONAL RESTRICTIONS
 
-R
-D
-S
+To further enhance user experience and security, Android 14 imposes additional restrictions on starting activities from the background. Apps must request explicit user permission or meet specific criteria to launch activities while in the background. This change prevents apps from disrupting the user with unexpected activity launches and ensures that background activities do not interfere with the user’s current task. 
+
+This builds upon previous Android versions that aimed to limit disruptive background activity and enhance the user experience. The new restrictions in Android 14 make it even more challenging for apps to launch activities without direct user interaction. 
+
+How do we deal with this new restriction?
+
+Start with Foreground Services: Apps targeting Android 14 that attempt to start an activity from the background must now run a foreground service. This means the app needs to provide a persistent notification to the user, clearly indicating that it's performing an ongoing operation. There are exceptions, however: the system generally allows starting an activity if it's directly initiated by a user action, such as tapping a notification or interacting with an app widget.
+
+
+
 
