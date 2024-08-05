@@ -1,3 +1,4 @@
+<a name="mintargetapi"></a>
 
 ## Minimum Installable Target API (and view on Android’s Compatibility Framework Tools)
 
