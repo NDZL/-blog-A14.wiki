@@ -49,6 +49,8 @@ Please take it as a clear message that a fast periodic job must be done in the f
 And yes! I could also seen the WorkManager doing its work after 15 minutes!
 
 ![image](https://github.com/user-attachments/assets/35585ee9-f1fa-4a23-955c-e4cf2e10f327)
+ 
+The JobScheduler also did its duty; it was called around every 12 minutes during my tests.
 
 
 ### KILLING OWN PROCESSES
