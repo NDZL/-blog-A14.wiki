@@ -1,7 +1,10 @@
-Another critical update is the default denial of exact alarms. In Android 14, apps will no longer be able to schedule exact alarms by default, a significant change aimed at conserving battery life and optimizing system resources. Exact alarms can wake the device from sleep and consume significant power, so restricting their use helps extend battery life. Developers who require the use of exact alarms will need to request special permission from the user. While some apps might require precise timing for specific functionalities, most can adapt to using inexact alarms without significant impact. Developers can request permission for SCHEDULE_EXACT_ALARM if necessary, but they must provide a clear justification for its use. 
+Another critical update is the default denial of exact alarms. It is applied to all apps running on Android 14.
+
+Apps will no longer be able to schedule exact alarms by default, a significant change designed to conserve battery life and optimize system resources.
+
+Exact alarms can wake the device from sleep and consume significant power, so restricting their use helps extend battery life. Developers who require exact alarms must request special permission from the user. While some apps might require precise timing for specific functionalities, most can adapt to using inexact alarms without significant impact. Developers can request permission for SCHEDULE_EXACT_ALARM if necessary, but they must provide a clear justification for its use. 
 
  
-
 In Android 14, a significant change has been introduced regarding the scheduling of exact alarms. Apps targeting Android 14 are now denied the ability to schedule exact alarms by default. This means that alarms set using setExact() or setExactAndAllowWhileIdle() will no longer fire at the precise time specified, unless the app has been granted a special permission or meets specific exemption criteria. 
 
 Reasons for the Change: 
