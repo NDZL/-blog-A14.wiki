@@ -40,7 +40,7 @@ Some code around this feature:
 I've created an **`App`** and its **`Companion`** for your convenience. To exercise the new feature, refer to [this piece of code ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/companion/src/main/java/com/ndzl/a14companion/MainActivity.kt#L53).
 
 It works as follows:
-- `App` [sends a Pending Intent ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L334) to `Companion`. Then `App` goes in the background.
+- `App` [sends a Pending Intent ](https://github.com/NDZL/A14-CHALLENGER/blob/e3b45a9125dbd1a2e0e523f45f6e51d456f73df3/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L330) to `Companion`. Then `App` goes in the background.
 - `Companion` receives the Pending Intent and, after 10 seconds, executes it, staying in the foreground.
 - If you don't set the _`setPendingIntentBackgroundActivityStartMode`_ flag mode when `Companion` executes the intent, the target activity is triggered but not brought up. The target activity is shown with the flag set instead, despite its app being in the background.
 
