@@ -52,6 +52,9 @@ And yes! I could also seen the WorkManager doing its work after 15 minutes!
  
 The JobScheduler also did its duty; it was called around every 12 minutes during my tests.
 
+![image](https://github.com/user-attachments/assets/d12e0c2f-12fe-4449-abd6-d1b13e8d49df)
+
+
 
 ### KILLING OWN PROCESSES
 
