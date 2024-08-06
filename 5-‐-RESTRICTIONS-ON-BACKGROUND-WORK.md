@@ -19,6 +19,22 @@ Such behavior matches another change, about the fact that the [System enforces c
 
 Developers are advised to use WorkManager or JobScheduler to schedule background tasks with appropriate constraints and delays. They should also implement robust state management mechanisms to ensure that background tasks can be resumed or rescheduled appropriately when the app transitions out of the cached state. This is because - [as stated here](https://developer.android.com/about/versions/14/behavior-changes-all#cached-apps) - _Apps that use typical framework-supported lifecycle APIs – such as [services](https://developer.android.com/guide/components/services), [JobScheduler](https://developer.android.com/reference/android/app/job/JobScheduler), and [Jetpack WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) – shouldn't be impacted by these changes_.
 
+Let's put this to work!
+
+I've set up a few ways to perform work in the background in this routine XXXXXXX
+- a Runnable object
+- a Coroutine
+- a JobScheduler
+
+The first two workers stopped working between 2 and 3 minutes after they started
+
+![image](https://github.com/user-attachments/assets/8fc86d07-a339-4547-b454-ab35b30daa36)
+
+
+The JobScheduler ....XXXXXXX
+
+
+
 ### KILLING OWN PROCESSES
 
 To enhance security and system stability, Android 14 restricts apps to only killing their background processes. In previous versions, apps could kill processes of other apps, which could lead to instability and security risks. This change ensures that apps are more sandboxed and that no app can interfere with the operations of another, thereby improving overall system reliability. This means an app can no longer terminate processes belonging to other apps, even if it previously had the necessary permissions. The `killBackgroundProcesses` API usage [is given here](https://developer.android.com/about/versions/14/behavior-changes-all#kill-own-background-processes).
