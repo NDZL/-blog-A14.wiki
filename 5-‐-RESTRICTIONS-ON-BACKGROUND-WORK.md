@@ -26,13 +26,17 @@ I've set up a few ways to perform work in the background in this routine XXXXXXX
 - a Coroutine
 - a JobScheduler
 
-The first two workers stopped working between 2 and 3 minutes after they started
+The first two workers stopped working between 2 and 3 minutes after they started.
 
 ![image](https://github.com/user-attachments/assets/8fc86d07-a339-4547-b454-ab35b30daa36)
 
+Here is another run when even a Java thread-based counter was added
 
-The JobScheduler ....XXXXXXX
+![image](https://github.com/user-attachments/assets/3fa75761-5ebf-4514-8761-6a647aa4fe48)
 
+Unfortunately, JobSchedulers and WorkManagers are subject to a minimum periodic interval of 15 minutes.
+If you try to make it faster, you get your value authored `Interval duration lesser than minimum allowed value; Changed to 900000`.
+Please take it as a clear message that a fast periodic job must be done in the foreground and that the background is the right place for slowly periodic tasks.
 
 
 ### KILLING OWN PROCESSES
