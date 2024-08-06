@@ -46,6 +46,9 @@ As seen above, Google recommends using the standard lifecycle tools to manage wo
 If you try to make it faster, your value will be authored: `Interval duration lesser than minimum allowed value; Changed to 900000`.
 Please take it as a clear message that a fast periodic job must be done in the foreground and that the background is the right place for slowly periodic tasks.
 
+And yes! I could also seen the WorkManager doing its work after 15 minutes!
+
+
 
 ### KILLING OWN PROCESSES
 
