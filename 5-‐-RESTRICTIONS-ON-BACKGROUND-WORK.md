@@ -21,7 +21,7 @@ Developers are advised to use WorkManager or JobScheduler to schedule background
 
 Let's put this to work!
 
-I've set up a few ways to perform work in the background in this routine XXXXXXX
+I've set up a few ways to perform work in the background [in this routine](https://github.com/NDZL/A14-CHALLENGER/blob/2f8966de0120379d366b60b1f83e1a69c440c85e/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L340) 
 - a Runnable object
 - a Coroutine
 - a Java thread
