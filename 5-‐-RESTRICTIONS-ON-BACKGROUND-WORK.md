@@ -13,7 +13,7 @@ This section is meant to cover a bunch of changes:
 
 ### CACHED STATES
 
-In Android 14, background work is disallowed shortly after once an app process enters a cached state. This change is designed to optimize battery life and performance further. When an app is in a cached state, the user is not actively interacting with it. Therefore, restricting background activities for such apps ensures that system resources are allocated to apps and services that the user is actively using. 
+In Android 14, background work is disallowed shortly after an app process enters a cached state. This change is designed to optimize battery life and performance further. When an app is in a cached state, the user is not actively interacting with it. Therefore, restricting background activities for such apps ensures that system resources are allocated to apps and services that the user is actively using. 
 
 Such behavior matches another change, about the fact that the [System enforces cached-app resource usage](https://developer.android.com/about/versions/14/behavior-changes-all#cached-apps): by design, an app's process is in a _**cached state**_ when it's moved to the background and no other app process components are running.
 
@@ -28,7 +28,7 @@ I've set up a few ways to perform work in the background [in this routine](https
 - a JobScheduler
 - a WorkManager
 
-The cached state started when the app went in the background, and the `onStop()` method was invoked.
+The cached state started when the app was run in the background and the `onStop()` method was invoked.
 
 ![image](https://github.com/user-attachments/assets/d8adc34f-c7c8-49f6-92cf-b06534516f02)
 
@@ -36,7 +36,7 @@ In a run, the first three workers stopped between 2 and 3 minutes after the app 
 
 ![image](https://github.com/user-attachments/assets/8fc86d07-a339-4547-b454-ab35b30daa36)
 
-Here is another run when even a Java thread-based counter was added, and it lasted around 10 minutes
+Here is another run when even a Java thread-based counter was added, lasting around 10 minutes.
 
 ![image](https://github.com/user-attachments/assets/b510bdaf-f603-4139-aca6-db28b52b92b7)
 
