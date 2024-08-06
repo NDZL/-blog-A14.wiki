@@ -28,10 +28,11 @@ I've set up a few ways to perform work in the background in this routine XXXXXXX
 - a JobScheduler
 - a WorkManager
 
-The first three workers stopped between 2 and 3 minutes after the app entered the cached state. The cached state started when the app went in the background, and the `onStop()` method was invoked.
+The cached state started when the app went in the background, and the `onStop()` method was invoked.
 
 ![image](https://github.com/user-attachments/assets/d8adc34f-c7c8-49f6-92cf-b06534516f02)
 
+The first three workers stopped between 2 and 3 minutes after the app entered the cached state. 
 
 ![image](https://github.com/user-attachments/assets/8fc86d07-a339-4547-b454-ab35b30daa36)
 
