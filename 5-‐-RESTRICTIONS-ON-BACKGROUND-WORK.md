@@ -32,7 +32,7 @@ The cached state started when the app went in the background, and the `onStop()`
 
 ![image](https://github.com/user-attachments/assets/d8adc34f-c7c8-49f6-92cf-b06534516f02)
 
-The first three workers stopped between 2 and 3 minutes after the app entered the cached state. 
+In a run, the first three workers stopped between 2 and 3 minutes after the app entered the cached state.  Such time, however, is unpredictable, so it's unrepeatable.
 
 ![image](https://github.com/user-attachments/assets/8fc86d07-a339-4547-b454-ab35b30daa36)
 
