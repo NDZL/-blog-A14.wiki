@@ -36,13 +36,13 @@ The [Android documentation](https://developer.android.com/about/versions/14/beha
 Also, see this [doc page](https://developer.android.com/guide/components/activities/background-starts).
 
 Some code around this feature:
-- First, you won't get an exception if you try to start an activity from the background. Instead, you'll get a _warning_ like this `Background activity launch blocked`
-- I've created an App and its Companion for your convenience. Refer to [this piece of code ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/companion/src/main/java/com/ndzl/a14companion/MainActivity.kt#L53) to exercise the new feature.
+- First, you won't get an exception if you try to start an activity from the background, violating this restriction. Instead, you'll get a _warning_ like this `Background activity launch blocked`
+I've created an `App` and its `Companion` for your convenience. To exercise the new feature, refer to [this piece of code ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/companion/src/main/java/com/ndzl/a14companion/MainActivity.kt#L53).
 
 It works as follows:
-- App [sends a Pending Intent ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L334) to Companion. Then App goes in the background.
-- Companion receives the Pending Intent and, after 10 seconds, executes it, staying in the foreground.
-- If you don't set the `setPendingIntentBackgroundActivityStartMode` flag mode when Companion executes the intent, the target activity is triggered but not brought up.
+- `App` [sends a Pending Intent ](https://github.com/NDZL/A14-CHALLENGER/blob/92ea6b9ceb1a4ff96a0fb751f2ebe2fe9394a6e1/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L334) to `Companion`. Then `App` goes in the background.
+- `Companion` receives the Pending Intent and, after 10 seconds, executes it, staying in the foreground.
+- If you don't set the `_setPendingIntentBackgroundActivityStartMode_` flag mode when `Companion` executes the intent, the target activity is triggered but not brought up. The target activity is shown with the flag set instead, despite its app being in the background.
 
 
 
