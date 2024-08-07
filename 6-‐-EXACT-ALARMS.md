@@ -24,6 +24,13 @@ So, let me grant it ( _manually_ for the moment)
 
 ![image](https://github.com/user-attachments/assets/87eea82a-ae36-405c-af4e-cb02ee80c57b)
 
+It's all set! Here I'm firing the alarm 
+
+
+Once scheduled, alarms are managed by the OS, so you can even list them `adb shell dumpsys alarm`
+
+![image](https://github.com/user-attachments/assets/e025cff8-5e5c-4637-818e-292d7a2a1fc5)
+
 
 
 
