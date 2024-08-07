@@ -11,7 +11,7 @@ This means that alarms set using `setExact()` or `setExactAndAllowWhileIdle()` w
 Explore Alternative Approaches - Investigate alternative methods for achieving the desired functionality without relying on exact alarms, such as using WorkManager or JobScheduler for background tasks. 
 
 However, let's see our sample app's behavior when it tries setting an exact alarm.
-I've added a `<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>`
+I've added a `<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>`.
 Also, I noticed that it does not appear as a standard _runtime_ permission; 
 
 ![image](https://github.com/user-attachments/assets/a9eae5a3-8641-416c-8038-95ab788c01e8)
