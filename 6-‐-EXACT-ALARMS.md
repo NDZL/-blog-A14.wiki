@@ -28,6 +28,7 @@ So, let me grant it ( _manually_ ). Once set, an Advanced section in the App Inf
 It's all set! Here [I'm firing the alarm](https://github.com/NDZL/A14-CHALLENGER/blob/25ecb5e217b7d3f7b848ccfcb75ab71125c33c95/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L365) 
 
 Note that
+- Trying to set the exact alarm without the proper permission in place returns `Caller com.ndzl.a14challenger needs to hold android.permission.SCHEDULE_EXACT_ALARM or android.permission.USE_EXACT_ALARM to set exact alarms.`
 - One code line before, I had to assert `canScheduleExactAlarms()`
 - Exact Alarms work through a system component invocation, which is triggered by a pending intent
 - At the scheduled time, a specific broadcast receiver ( `ExactAlarmReceiver` ) is invoked
