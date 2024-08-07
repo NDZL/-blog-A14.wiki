@@ -12,7 +12,7 @@ Explore Alternative Approaches - Investigate alternative methods for achieving t
 
 However, let's see our sample app's behavior when it tries setting an exact alarm.
 I've added a `<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>`
-Also, I noticed that it does not appear as a standard _runtime _permission; 
+Also, I noticed that it does not appear as a standard _runtime_ permission; 
 
 ![image](https://github.com/user-attachments/assets/a9eae5a3-8641-416c-8038-95ab788c01e8)
 
