@@ -30,7 +30,11 @@ Note that
 - One code line before, I had to assert `canScheduleExactAlarms()`
 - Exact Alarms work through a system component invocation, which is triggered by a pending intent
 - At the scheduled time, a specific broadcast receiver is invoked `ExactAlarmReceiver`
-- In my case I set the `android.app.AlarmManager.RTC_WAKEUP` type of alarm, which wakes up the device in case it's sleeping
+- The broadcast receiver is manifest-declared
+    
+    ![image](https://github.com/user-attachments/assets/ca6bbffc-ae8c-4375-96b4-75a68fa5ae8e)
+
+- In my case, I set the `android.app.AlarmManager.RTC_WAKEUP` type of alarm, which wakes up the device in case it's sleeping
 
 Once scheduled, alarms are managed by the OS, so you can even list them `adb shell dumpsys alarm`
 
