@@ -22,8 +22,7 @@ Rather, it looks like one of those permissions that require _special_ attention 
 
 So, let me grant it ( _manually_ ). Once set, an Advanced section in the App Info reminds that Alarms are allowed
 
-![image](https://github.com/user-attachments/assets/87eea82a-ae36-405c-af4e-cb02ee80c57b)    
-![image](https://github.com/user-attachments/assets/79447e32-0ddf-4131-9937-270c11c1e694)
+![image](https://github.com/user-attachments/assets/87eea82a-ae36-405c-af4e-cb02ee80c57b) ![image](https://github.com/user-attachments/assets/79447e32-0ddf-4131-9937-270c11c1e694)
 
 
 It's all set! Here [I'm firing the alarm](https://github.com/NDZL/A14-CHALLENGER/blob/25ecb5e217b7d3f7b848ccfcb75ab71125c33c95/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L365) 
