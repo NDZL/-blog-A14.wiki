@@ -22,6 +22,8 @@ Rather, it looks like one of those permissions that require _special_ attention 
 
 So, let me grant it ( _manually_ for the moment)
 
-![image](https://github.com/user-attachments/assets/06633adb-d6db-41a7-8f74-8c8b2ba41c5c)
+![image](https://github.com/user-attachments/assets/87eea82a-ae36-405c-af4e-cb02ee80c57b)
+
+
 
 
