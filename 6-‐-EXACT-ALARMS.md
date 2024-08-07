@@ -16,11 +16,11 @@ Also, I noticed that it does not appear as a standard _runtime _permission;
 
 ![image](https://github.com/user-attachments/assets/a9eae5a3-8641-416c-8038-95ab788c01e8)
 
-Rather, it looks like one of those permissions that require __special __attention by the user
+Rather, it looks like one of those permissions that require _special _ attention by the user
 
 ![image](https://github.com/user-attachments/assets/5a5f6f0c-cec6-4e45-b8be-c6bc1bc5ffd9)
 
-So, let me grant it (_manually _for the moment)
+So, let me grant it ( _manually_ for the moment)
 
 ![image](https://github.com/user-attachments/assets/06633adb-d6db-41a7-8f74-8c8b2ba41c5c)
 
