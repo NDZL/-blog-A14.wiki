@@ -24,8 +24,13 @@ So, let me grant it ( _manually_ for the moment)
 
 ![image](https://github.com/user-attachments/assets/87eea82a-ae36-405c-af4e-cb02ee80c57b)
 
-It's all set! Here I'm firing the alarm 
+It's all set! Here [I'm firing the alarm](https://github.com/NDZL/A14-CHALLENGER/blob/25ecb5e217b7d3f7b848ccfcb75ab71125c33c95/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L365) 
 
+Note that
+- One code line before, I had to assert `canScheduleExactAlarms()`
+- Exact Alarms work through a system component invocation, which is triggered by a pending intent
+- At the scheduled time, a specific broadcast receiver is invoked `ExactAlarmReceiver`
+- In my case I set the `android.app.AlarmManager.RTC_WAKEUP` type of alarm, which wakes up the device in case it's sleeping
 
 Once scheduled, alarms are managed by the OS, so you can even list them `adb shell dumpsys alarm`
 
