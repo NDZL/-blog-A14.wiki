@@ -9,3 +9,19 @@ _Exact alarms can wake the device from sleep and consume significant power, so r
 This means that alarms set using `setExact()` or `setExactAndAllowWhileIdle()` will no longer fire at the precise time specified unless the app has been granted special permission or meets specific exemption criteria. 
 
 Explore Alternative Approaches - Investigate alternative methods for achieving the desired functionality without relying on exact alarms, such as using WorkManager or JobScheduler for background tasks. 
+
+However, let's see our sample app's behavior when it tries setting an exact alarm.
+I've added a `<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>`
+Also, I noticed that it does not appear as a standard _runtime _permission; 
+
+![image](https://github.com/user-attachments/assets/a9eae5a3-8641-416c-8038-95ab788c01e8)
+
+Rather, it looks like one of those permissions that require __special __attention by the user
+
+![image](https://github.com/user-attachments/assets/5a5f6f0c-cec6-4e45-b8be-c6bc1bc5ffd9)
+
+So, let me grant it (_manually _for the moment)
+
+![image](https://github.com/user-attachments/assets/06633adb-d6db-41a7-8f74-8c8b2ba41c5c)
+
+
