@@ -29,7 +29,7 @@ It's all set! Here [I'm firing the alarm](https://github.com/NDZL/A14-CHALLENGER
 Note that
 - One code line before, I had to assert `canScheduleExactAlarms()`
 - Exact Alarms work through a system component invocation, which is triggered by a pending intent
-- At the scheduled time, a specific broadcast receiver is invoked `ExactAlarmReceiver`
+- At the scheduled time, a specific broadcast receiver ( `ExactAlarmReceiver` ) is invoked
 - The broadcast receiver is manifest-declared
     
     ![image](https://github.com/user-attachments/assets/ca6bbffc-ae8c-4375-96b4-75a68fa5ae8e)
