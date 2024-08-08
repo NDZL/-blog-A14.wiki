@@ -18,15 +18,13 @@ More or less consistently, this sent my A14Challenger app into the cached state 
 
 Let's read together the following logcat where I captured a queued broadcast
 
-![image](https://github.com/user-attachments/assets/0f44af9c-a99f-4cfd-8964-e61780ebcd22)
+![image](https://github.com/user-attachments/assets/444a3e3d-4d9e-4f5c-9582-e509da875778)
 
-- At 17:13:15, my sample app entered the background. Then I disconnected the device from the power cable and manually switched off the screen.
+
+- At 17:27:56, my sample app entered the background. Then I disconnected the device from the power cable and manually switched off the screen.
 - Soon after, I got the SCREEN_OFF event. Recall that SCREEN_OFF means "when the device becomes non-interactive."
 - Then I turned the device on and held on to the launcher
-- Around 17:15:00, I switched to the A14Challenger app, which still was in the background, and only at that time the SCREE_ON event was delivered to my app
+Around 17:30:08, I switched to the A14Challenger app, which was still in the background. Only at that time were the SCREEN_OFF and SCREEN_ON events delivered to my app almost concurrently.
 
 It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
-
-
-
 
