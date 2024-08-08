@@ -23,8 +23,8 @@ Let's read together the following logcat where I captured a queued broadcast
 
 - At 17:27:56, my sample app entered the background. Then I disconnected the device from the power cable and manually switched off the screen.
 - Soon after, I got the SCREEN_OFF event. Recall that SCREEN_OFF means "when the device becomes non-interactive."
-- Then I turned the device on and held on to the launcher
-Around 17:30:08, I switched to the A14Challenger app, which was still in the background. Only at that time were the SCREEN_OFF and SCREEN_ON events delivered to my app almost concurrently.
+- Before 17:30:08, I turned the device on and held on to the launcher for a while - this doesn't get logged
+- At 17:30:08, I switched to the A14Challenger app, which was still in the background. Only then were the SCREEN_OFF and SCREEN_ON events delivered to my app almost concurrently.
 
 It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
 
