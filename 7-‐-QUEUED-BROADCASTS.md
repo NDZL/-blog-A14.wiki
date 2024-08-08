@@ -26,5 +26,7 @@ Let's read together the following logcat where I captured a queued broadcast
 - Before 17:30:08, I turned the device on and held on to the launcher for a while - this doesn't get logged
 - At 17:30:08, I switched to the A14Challenger app, which was still in the background. Only then were the SCREEN_OFF and SCREEN_ON events delivered to my app almost concurrently.
 
+[Refer here](https://github.com/NDZL/A14-CHALLENGER/blob/d82e1ab45544fa3398ca23d40ebf7c69a4b3d882/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L293) to replicate this behavior.
+
 It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
 
