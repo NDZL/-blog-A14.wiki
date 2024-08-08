@@ -4,12 +4,17 @@
 
 ## Queued Broadcasts
 
-Earlier in this blog I covered the [_cached states_](#cachedstates), and here I'm adding a deep dive into how context-registered broadcasts are queued while apps are cached. According to [Google documentation](https://developer.android.com/about/versions/14/behavior-changes-all#pending-broadcasts-queued) -  the system may place context-registered broadcasts in a queue when these broadcasts are set for delivery to an app that's in the cached state.
+Earlier in this blog, I covered the [_cached states_](#cachedstates), and I'm adding a deep dive into how context-registered broadcasts are queued while apps are cached. According to [Google documentation](https://developer.android.com/about/versions/14/behavior-changes-all#pending-broadcasts-queued) -  the system may place context-registered broadcasts in a queue when these broadcasts are set for delivery to an app that's in the cached state.
 
 First, we need to understand [Context-Registered Broadcasts](https://developer.android.com/develop/background-work/background-tasks/broadcasts#context-registered-receivers). These broadcasts are registered _dynamically_ within an app's context **(using registerReceiver())** rather than being declared statically in the manifest. Also, Context-registered receivers receive broadcasts as long as their registering context is valid. 
 
 For example, if you register within an _Activity_ context, you receive broadcasts as long as the activity is not destroyed. If you register with the _Application_ context, you receive broadcasts as long as the app runs.
-When the app is not running, the system might queue these broadcasts until the app starts again.
+When the app is not running, the system might queue these broadcasts until the app starts again, providing a clear understanding of the system's behavior.
+
+However, witnessing this queuing feature in action is not as straightforward as one might think. It requires the app to be in a cached state, without being killed. I used a couple of tricks that worked for me:
+- I set the battery at a lower level `adb shell dumpsys battery set level 12`
+- I opened several apps and used them intensively; e.g. watching videos on YouTube
+more o less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up)
 
 
 
