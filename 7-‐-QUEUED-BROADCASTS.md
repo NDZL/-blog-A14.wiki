@@ -16,6 +16,8 @@ However, witnessing this queuing feature in action is more complex than one migh
 - I opened several apps and used them intensively, e.g. watching videos on YouTube
 More or less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up). Then I sent broadcasts through adb and I could observe its behavior.
 
+It's also relevant to note that important broadcasts that are declared in the manifest temporarily remove apps from the cached state for delivery.
+
 
 
 
