@@ -14,9 +14,9 @@ When the app is not running, the system might queue these broadcasts until the a
 However, witnessing this queuing feature in action is more complex than one might think. It requires the app to be in a cached state without being killed. I used a couple of tricks that worked for me:
 - I set the battery at a lower level `adb shell dumpsys battery set level 12`
 - I opened several apps and used them intensively, e.g. watching videos on YouTube
-More or less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up). Then I sent broadcasts through adb and I could observe its behavior.
+More or less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up). Not all types of broadcasts are subject to this delayed process; as an example, Google cites _less important system broadcasts_ such as [ACTION_SCREEN_ON](https://developer.android.com/reference/android/content/Intent#ACTION_SCREEN_ON) are deferred while the app is in a cached state.
 
-It's also relevant to note that important broadcasts that are declared in the manifest temporarily remove apps from the cached state for delivery.
+It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
 
 
 
