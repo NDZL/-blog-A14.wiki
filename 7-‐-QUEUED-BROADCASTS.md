@@ -11,10 +11,13 @@ First, we need to understand [Context-Registered Broadcasts](https://developer.a
 For example, if you register within an _Activity_ context, you receive broadcasts as long as the activity is not destroyed. If you register with the _Application_ context, you receive broadcasts as long as the app runs.
 When the app is not running, the system might queue these broadcasts until the app starts again, providing a clear understanding of the system's behavior.
 
-However, witnessing this queuing feature in action is not as straightforward as one might think. It requires the app to be in a cached state, without being killed. I used a couple of tricks that worked for me:
+However, witnessing this queuing feature in action is more complex than one might think. It requires the app to be in a cached state without being killed. I used a couple of tricks that worked for me:
 - I set the battery at a lower level `adb shell dumpsys battery set level 12`
-- I opened several apps and used them intensively; e.g. watching videos on YouTube
-more o less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up)
+- I opened several apps and used them intensively, e.g. watching videos on YouTube
+More or less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up). Then I sent broadcasts through adb and I could observe its behavior.
+
+
+
 
 
 
