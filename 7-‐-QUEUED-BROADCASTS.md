@@ -16,6 +16,11 @@ However, witnessing this queuing feature in action is more complex than one migh
 - I opened several apps and used them intensively, e.g. watching videos on YouTube
 More or less consistently, this sent my A14Challenger app into the cached state (counters stopped adding up). Not all types of broadcasts are subject to this delayed process; as an example, Google cites _less important system broadcasts_ such as [ACTION_SCREEN_ON](https://developer.android.com/reference/android/content/Intent#ACTION_SCREEN_ON) are deferred while the app is in a cached state.
 
+Let's read together the following logcat where I captured a queued broadcast
+
+![image](https://github.com/user-attachments/assets/79348e51-3c94-489e-8f1c-32acf735a7d6)
+
+
 It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
 
 
