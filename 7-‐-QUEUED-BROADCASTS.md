@@ -18,7 +18,7 @@ More or less consistently, this sent my A14Challenger app into the cached state 
 
 Let's read together the following logcat where I captured a queued broadcast
 
-![image](https://github.com/user-attachments/assets/79348e51-3c94-489e-8f1c-32acf735a7d6)
+![image](https://github.com/user-attachments/assets/0f44af9c-a99f-4cfd-8964-e61780ebcd22)
 
 
 It's also relevant to note that essential broadcasts declared in the manifest temporarily remove apps from the cached state for delivery.
