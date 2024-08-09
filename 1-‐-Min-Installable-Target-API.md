@@ -36,9 +36,10 @@ Proactively test your old app leveraging Android’s Compatibility Framework Too
 and also here specifically for Android 14: https://developer.android.com/about/versions/14/reference/compat-framework-changes 
 
 Note that updating a library or application's 
-•	compileSdk (which allows newer APIs to be used) can be done separately from updating
-•	targetSdk (which opts the app into new runtime behavior) and
-•	minSdk (which determines which devices the app can be installed on
+- **compileSdk** (which allows newer APIs to be used) can be done separately from updating
+- **targetSdk** (which opts the app into new runtime behavior) and
+- **minSdk** (which determines which devices the app can be installed on
+
 
 For instance, let’s exercise the permission type for FGS in Android 14. When targeting API 34+, this feature requires that the app Manifest holds a specific permission type.
 
