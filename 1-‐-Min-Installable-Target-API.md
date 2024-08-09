@@ -18,11 +18,11 @@ persistently fails.
 
 However, the task can be achieved using the debug tools (either through Android Studio or adb). 
 
-![image](https://github.com/user-attachments/assets/b081ff40-ee1e-45be-b7e0-a28adbf1dc0b)
+![image](https://github.com/user-attachments/assets/82ad4dd9-f2f6-4476-8b61-cdfb0b80dc94)
 
 The disclaimer above is displayed two times after installation and every time after the app’s storage is depleted.
 
-![image](https://github.com/user-attachments/assets/82ad4dd9-f2f6-4476-8b61-cdfb0b80dc94)
+![image](https://github.com/user-attachments/assets/b081ff40-ee1e-45be-b7e0-a28adbf1dc0b)
 
  
 Furthermore, if Play Protect is enabled, you might also see this prompt (documented here: https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning)
