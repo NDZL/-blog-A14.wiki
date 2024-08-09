@@ -3,7 +3,7 @@
 
 <a name="fgstyperequired"></a>
 
-## Foreground Service Types Are Required 
+## TYPED FOREGROUND SERVICES 
 
 Android 14 requires apps to declare specific foreground service types to improve clarity and control over foreground services. Foreground services are used for tasks that need to be immediately noticeable to the user, such as ongoing notifications or critical operations. By requiring apps to specify the type of foreground service, Android 14 ensures that these services are used appropriately and that users better understand why a service is running. 
 
