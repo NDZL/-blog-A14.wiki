@@ -20,36 +20,3 @@ Foreground services are strongly discouraged, and when a use case in your app is
 ![image](https://github.com/user-attachments/assets/bee349cd-1738-45a5-a7dd-40ebaa30093a)
 
 Where the type declaration occurs.
-For runtime-declared FGS this is a code example 
-
-`
-val serviceIntent = Intent(this, MyForegroundService::class.java) 
-
-serviceIntent.putExtra( 
-
-    ServiceInfo.FOREGROUND_SERVICE_TYPE_KEY, 
-
-    arrayOf( 
-
-        ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION, 
-
-        ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC 
-
-    ) 
-
-) 
-
-
-if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) { 
-
-    startForegroundService(serviceIntent) 
-
-} else { 
-
-    startService(serviceIntent) 
-
-}`
-
- 
-
-Key Takeaway: The mandatory declaration of foreground service types in Android 14 is a significant step towards a more transparent, secure, and well-managed foreground service ecosystem. Developers need to adapt their service implementations and accurately declare the appropriate types to ensure their apps comply with the new guidelines and provide a seamless user experience.  https://developer.android.com/develop/sensors-and-location/location/background  
