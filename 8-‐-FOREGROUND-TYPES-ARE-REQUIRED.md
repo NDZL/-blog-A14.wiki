@@ -1,14 +1,19 @@
-Foreground Service Types Are Required 
 
-To improve clarity and control over foreground services, Android 14 requires apps to declare specific foreground service types. Foreground services are used for tasks that need to be immediately noticeable to the user, such as ongoing notifications or critical operations. By requiring apps to specify the type of foreground service, Android 14 ensures that these services are used appropriately and that users have a better understanding of why a service is running. 
+<br>
 
-To provide greater transparency and user control over foreground services, Android 14 requires apps to declare the specific type of foreground service they are using. This helps users understand why an app is running in the foreground and manage their device’s resources more effectively. 
+<a name="fgstyperequired"></a>
 
- 
+## Foreground Service Types Are Required 
 
-In Android 14, Google introduces a significant change to how foreground services are managed. Apps targeting Android 14 are now required to declare the specific type of foreground service they are running. This means that when starting a foreground service, developers must specify one or more foreground service types that accurately reflect the purpose and functionality of the service. Key Changes: 
+Android 14 requires apps to declare specific foreground service types to improve clarity and control over foreground services. Foreground services are used for tasks that need to be immediately noticeable to the user, such as ongoing notifications or critical operations. By requiring apps to specify the type of foreground service, Android 14 ensures that these services are used appropriately and that users better understand why a service is running. 
 
-Mandatory Foreground Service Type Declaration: When starting a foreground service using startForeground(), apps must now provide one or more foreground service types from the ServiceInfo class. These types categorize the service based on its primary function, such as FOREGROUND_SERVICE_TYPE_CAMERA, FOREGROUND_SERVICE_TYPE_LOCATION, or FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK. 
+Mandatory Foreground Service Type Declaration actions:
+- When starting a foreground service using startForeground(), apps must now provide one or more foreground service types from the ServiceInfo class.
+- These types categorize the service based on its primary function, such as FOREGROUND_SERVICE_TYPE_CAMERA, FOREGROUND_SERVICE_TYPE_LOCATION, or FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK. 
+- The complete list of types [is published here.](https://developer.android.com/about/versions/14/changes/fgs-types-required)
+- Additionally, Android 14 introduces foreground service types for [health](https://developer.android.com/about/versions/14/changes/fgs-types-required#health) and [remote messaging](https://developer.android.com/about/versions/14/changes/fgs-types-required#remote-messaging) use cases. The system also reserves new types for [short services](https://developer.android.com/about/versions/14/changes/fgs-types-required#short-service), [special use cases](https://developer.android.com/about/versions/14/changes/fgs-types-required#special-use), and [system exemptions](https://developer.android.com/about/versions/14/changes/fgs-types-required#system-exempted).
+
+Foreground services are strongly discouraged, and when a use case in your app isn't associated with any of these types, Google recommends that you migrate your logic to use [WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) or [user-initiated data transfer jobs](https://developer.android.com/about/versions/14/changes/user-initiated-data-transfers).
 
 Enforcement and Restrictions: The system enforces the declared foreground service types and may apply restrictions or limitations based on the specified types. For example, a service declared as FOREGROUND_SERVICE_TYPE_LOCATION may be subject to location permission requirements and background location access restrictions. Reasons for the Change: 
 
