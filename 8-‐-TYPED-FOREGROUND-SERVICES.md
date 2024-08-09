@@ -24,18 +24,31 @@ For runtime-declared FGS this is a code example
 
 `
 val serviceIntent = Intent(this, MyForegroundService::class.java) 
+
 serviceIntent.putExtra( 
+
     ServiceInfo.FOREGROUND_SERVICE_TYPE_KEY, 
+
     arrayOf( 
+
         ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION, 
+
         ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC 
+
     ) 
+
 ) 
+
+
 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) { 
+
     startForegroundService(serviceIntent) 
+
 } else { 
+
     startService(serviceIntent) 
-} `
+
+}`
 
  
 
