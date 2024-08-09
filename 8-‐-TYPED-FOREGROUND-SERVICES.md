@@ -19,34 +19,22 @@ Foreground services are strongly discouraged, and when a use case in your app is
 
 ![image](https://github.com/user-attachments/assets/bee349cd-1738-45a5-a7dd-40ebaa30093a)
 
-where the type declaration occurs.
+Where the type declaration occurs.
+For runtime-declared FGS this is a code example 
 
-Enforcement and Restrictions: The system enforces the declared foreground service types and may apply restrictions or limitations based on the specified types. For example, a service declared as FOREGROUND_SERVICE_TYPE_LOCATION may be subject to location permission requirements and background location access restrictions. Reasons for the Change: 
-
-Improved System Management: By requiring explicit foreground service type declarations, Android 14 gains better insight into the purpose and behavior of foreground services running on the device. This allows the system to optimize resource management, prioritize critical services, and enforce appropriate restrictions. 
-
-Enhanced User Transparency: Declaring foreground service types provides users with more clarity about why an app is running a foreground service and what specific functionality it is providing. This enhances user trust and transparency. 
-
-Security and Privacy: The explicit categorization of foreground services enables the system to apply more targeted security and privacy controls, reducing the risk of misuse or unauthorized access to sensitive data or functionalities. Implications for Developers: 
-
-Accurate Type Declaration: Developers must carefully assess the purpose of their foreground services and declare the most appropriate foreground service types. Misdeclaration or omission of required types may lead to service termination or functional limitations. 
-
-Permission Management: Ensure that your app has the necessary permissions and user consent for the declared foreground service types. For example, a service using location functionality must request location permissions. 
-
-User Communication: Clearly communicate to users why your app is running a foreground service and what specific benefits it provides. This can be done through notifications or in-app messaging. Code Example (Declaring Foreground Service Types): 
-val serviceIntent = Intent(this, MyForegroundService::class.java) 
-serviceIntent.putExtra( 
-    ServiceInfo.FOREGROUND_SERVICE_TYPE_KEY, 
-    arrayOf( 
-        ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION, 
-        ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC 
-    ) 
-) 
-if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) { 
-    startForegroundService(serviceIntent) 
-} else { 
-    startService(serviceIntent) 
-} 
+`val serviceIntent = Intent(this, MyForegroundService::class.java) `
+`serviceIntent.putExtra( `
+`    ServiceInfo.FOREGROUND_SERVICE_TYPE_KEY, `
+`    arrayOf( `
+`        ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION, `
+`        ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC `
+`    ) `
+`) `
+`if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) { `
+`    startForegroundService(serviceIntent) `
+`} else { `
+`    startService(serviceIntent) `
+`}` 
 
  
 
