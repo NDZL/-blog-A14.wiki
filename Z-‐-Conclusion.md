@@ -7,8 +7,9 @@ In this year's blog on Android 14, I highlighted the features and changes that c
 
 ![image](https://github.com/user-attachments/assets/887421d5-a07c-4319-a480-3bdaa4af1538)  
 
-Check the list here
+Check the full list here
 
+![image](https://github.com/user-attachments/assets/bc86fb0e-692c-4d1c-9693-bffe1aed7be1)
 
 
 
