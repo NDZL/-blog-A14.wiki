@@ -15,6 +15,12 @@ Mandatory Foreground Service Type Declaration actions:
 
 Foreground services are strongly discouraged, and when a use case in your app isn't associated with any of these types, Google recommends that you migrate your logic to use [WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) or [user-initiated data transfer jobs](https://developer.android.com/about/versions/14/changes/user-initiated-data-transfers).
 
+[The code around this line](https://github.com/NDZL/A14-CHALLENGER/blob/d82e1ab45544fa3398ca23d40ebf7c69a4b3d882/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L87) shows how a typed FGS must be managed when targeting Android 14 API level. However, the critical difference is in the Manifest.xml
+
+![image](https://github.com/user-attachments/assets/bee349cd-1738-45a5-a7dd-40ebaa30093a)
+
+where the type declaration occurs.
+
 Enforcement and Restrictions: The system enforces the declared foreground service types and may apply restrictions or limitations based on the specified types. For example, a service declared as FOREGROUND_SERVICE_TYPE_LOCATION may be subject to location permission requirements and background location access restrictions. Reasons for the Change: 
 
 Improved System Management: By requiring explicit foreground service type declarations, Android 14 gains better insight into the purpose and behavior of foreground services running on the device. This allows the system to optimize resource management, prioritize critical services, and enforce appropriate restrictions. 
