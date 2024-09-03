@@ -25,7 +25,7 @@ In the following lines, I explore some of these changes by comparing the behavio
 ### UUIDs
 For the following input string, for instance,
 
-![image](https://github.com/user-attachments/assets/a4525d3b-18ee-4eb7-8ab4-11b281ff103b)
+![image](https://github.com/user-attachments/assets/0f175ad5-4082-45c4-aaba-b6b06bd014da)
 
 you'll get different exceptions when targeting:
 - Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
