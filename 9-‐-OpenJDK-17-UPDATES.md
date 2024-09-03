@@ -20,3 +20,9 @@ The most relevant changes could affect
 
 - UUID handling
 
+In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
+
+### UUIDs
+For the following input string, for instance, you'll get different exceptions when targeting:
+- Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: **UUID string too large**`
+
