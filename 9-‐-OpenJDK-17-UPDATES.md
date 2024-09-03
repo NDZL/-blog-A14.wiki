@@ -24,5 +24,5 @@ In the following lines, I explore some of these changes by comparing the behavio
 
 ### UUIDs
 For the following input string, for instance, you'll get different exceptions when targeting:
-- Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: **UUID string too large** `
+- Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: <b>UUID string too large</b> `
 
