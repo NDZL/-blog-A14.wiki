@@ -24,5 +24,6 @@ In the following lines, I explore some of these changes by comparing the behavio
 
 ### UUIDs
 For the following input string, for instance, you'll get different exceptions when targeting:
+- Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`
 - Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`
 
