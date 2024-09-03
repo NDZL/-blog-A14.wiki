@@ -23,7 +23,11 @@ The most relevant changes could affect
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
 ### UUIDs
-For the following input string, for instance, you'll get different exceptions when targeting:
+For the following input string, for instance,
+
+![image](https://github.com/user-attachments/assets/a4525d3b-18ee-4eb7-8ab4-11b281ff103b)
+
+you'll get different exceptions when targeting:
 - Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
 - Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
 
