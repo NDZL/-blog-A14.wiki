@@ -14,7 +14,7 @@ The most relevant changes could affect
 
 - Pattern Matching for switch: More expressive and concise switch statements. 
 
-- [Pattern Matching for instanceof](https://openjdk.org/jeps/394), which allows an object to be treated as having a specific type in an instanceof without any additional variables
+- Pattern Matching for `instanceof`, which allows an object to be treated as having a specific type in an instanceof without any additional variables, see [here](https://openjdk.org/jeps/394)
 
 - Records: Simplified creation of data classes. 
 
