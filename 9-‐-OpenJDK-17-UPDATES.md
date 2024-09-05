@@ -12,7 +12,7 @@ The most relevant changes could affect
 
 - Sealed Classes: Enhanced control over class hierarchies and inheritance. 
 
-- Pattern Matching for switch: More expressive and concise switch statements. 
+- Pattern Matching for `switch`: More expressive and concise switch statements. 
 
 - Pattern Matching for `instanceof`, which allows an object to be treated as having a specific type in an instanceof without any additional variables, see [here](https://openjdk.org/jeps/394)
 
