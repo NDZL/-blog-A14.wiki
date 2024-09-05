@@ -18,7 +18,7 @@ The most relevant changes could affect
 
 - Records: Simplified creation of data classes. 
 
-- Text Blocks: Improved handling of multi-line strings. 
+- Text Blocks: Improved handling of multi-line strings. Appreciate the improvement [here.](https://openjdk.org/jeps/378)
 
 - UUID handling
 
