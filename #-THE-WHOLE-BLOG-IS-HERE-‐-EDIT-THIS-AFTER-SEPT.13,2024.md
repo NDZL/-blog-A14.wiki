@@ -25,6 +25,7 @@ PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+
 
 * All blog code was developed and tested on Zebra AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04 BSP.
 * Reference code is found here [https://github.com/NDZL/A14-CHALLENGER](https://github.com/NDZL/A14-CHALLENGER)
+* "Android" is a trademark of Google LLC.
 
 <br>
 
