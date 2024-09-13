@@ -9,7 +9,7 @@ Android 14 Quarterly Platform Release 2 introduces a new API for app screen shar
 
 This is achieved by more granular permissions for screen sharing, allowing users to grant specific apps access to capture their screen content. It means users can choose which apps can record or share their screen, preventing unauthorized access and protecting sensitive information.
 
-[This Google documentation](https://developer.android.com/about/versions/14/features/app-screen-sharing)  is a good starting point. Also, recall that [the user consent is required for each MediaProjection capture session](https://developer.android.com/about/versions/14/behavior-changes-14#media-projection-consent)
+[This Google documentation](https://developer.android.com/about/versions/14/features/app-screen-sharing)  is a good starting point, but your one-stop-shop for this topic is [the article from Google's Francesco Romano.](https://android-developers.googleblog.com/2024/03/enhanced-screen-sharing-capabilities-in-android-14.html)  Also, recall that [the user consent is required for each MediaProjection capture session](https://developer.android.com/about/versions/14/behavior-changes-14#media-projection-consent)
 
 
 
