@@ -61,7 +61,7 @@ The disclaimer below is displayed two times after installation and every time af
 
 
  
-Furthermore, if Play Protect is enabled, you might also see this prompt (documented here: https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning)
+Furthermore, if Play Protect is enabled, you might also see this prompt (documented here: [https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning](https://developers.google.com/android/play-protect/warning-dev-guidance#android_app_compatibility_too_low_warning))
 
 ![image](https://github.com/user-attachments/assets/e0f863d5-2751-46e3-a800-c7c5015ca8e2)
 
