@@ -72,5 +72,14 @@ This Java snippet for instance, returns the same exception in both JDK 8 and 17
 
 ![image](https://github.com/user-attachments/assets/0b206081-4c24-4e7b-bd14-da8efbacf7d1)
 
+On the converse, the following piece of code returns a different exception at a lower level
+![image](https://github.com/user-attachments/assets/db44ff8a-e1cb-4801-a495-ff7280f020b2)
+
+JDK 17: 
+![image](https://github.com/user-attachments/assets/a64f2f8b-9ac4-47f9-abaf-82bd59de8295)
+
+JDK 8:
+
+
 
 
