@@ -25,6 +25,18 @@ The most relevant changes could affect
 
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
+To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules, aligned to the respective language versions
+
+Module 'app', targeting API 34
+
+![image](https://github.com/user-attachments/assets/29bca10f-6ea7-489c-9b46-025b01244275)
+
+Module 'oldApiTarget', targeting API 27
+
+![image](https://github.com/user-attachments/assets/0492b8b9-b2da-4685-bbdf-e1fc827fc250)
+
+
+
 ### UUIDs
 For the following input string, for instance,
 
