@@ -169,6 +169,7 @@ Should the user reject the Save action by pressing 'Never,' an exception is retu
 `Exception handling
 com.ndzl.a14challenger               D  CreateCredentialException During save password, found password failure response from one tap 16: [28435] The save prompt is disabled for the current app. To restore, remove this app from the "Never save" list in the Smart Lock for Passwords settings for all accounts on this device.
 `
+
 So, to remove the exception just added to the Password Manager, you need to visit
 
 `Settings / Passwords and Accounts / Autofill service / Google Password Manager / Settings icon:`
