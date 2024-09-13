@@ -36,7 +36,7 @@ PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+
 
 
 Level One of the significant changes in Android™14 is the introduction of a minimum installable target API level (23). This means that apps must target a certain API level to be installable on devices running Android 14. This change aims to improve the security and performance of apps, ensuring they use modern practices and APIs. By enforcing a minimum API level, Google aims to reduce the number of legacy apps that may not adhere to the latest security protocols and performance standards. There are also security reasons behind this rule. By enforcing a higher minimum target API level, Google ensures that apps leverage the latest improvements, reducing the risk of vulnerabilities and exploits. Finally, this helps minimize ecosystem fragmentation.
-Read Google’s documentation here: https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level
+Read Google’s documentation here: [https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level](https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level)
 And here is what I found when I challenged this new requirement.
 Manually installing the app via adb 
  
@@ -67,7 +67,7 @@ Furthermore, if Play Protect is enabled, you might also see this prompt (documen
 Implications for Developers and Best Practices
 Compatibility: Developers need to ensure their apps are compatible with Android 14. This may involve updating existing code, using compatibility libraries, or providing alternative implementations for older Android versions.
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
-and also here specifically for Android 14: https://developer.android.com/about/versions/14/reference/compat-framework-changes 
+and also here specifically for Android 14: [https://developer.android.com/about/versions/14/reference/compat-framework-changes ](https://developer.android.com/about/versions/14/reference/compat-framework-changes ).
 
 Note that updating a library or application's 
 - **compileSdk** (which allows newer APIs to be used) can be done separately from updating
@@ -124,7 +124,7 @@ It has been designed to support back Android 4.4 (API level 19) devices through 
 
 Credential Manager offers several services to developers:
 - Traditional username and password
-- Passkeys - which is based on the Fido Alliance industry-standard https://fidoalliance.org/how-fido-works/ and https://developer.android.com/identity/sign-in/credential-manager#about-passkeys
+- Passkeys - which is based on the Fido Alliance industry standard [https://fidoalliance.org/how-fido-works/](https://fidoalliance.org/how-fido-works/) and [https://developer.android.com/identity/sign-in/credential-manager#about-passkeys](https://developer.android.com/identity/sign-in/credential-manager#about-passkeys)
 - Federated sign-in solutions
 - Enhanced Autofill
 
@@ -148,9 +148,7 @@ Add this code when you need to **_save_** new credentials.
 
 ![image](https://github.com/user-attachments/assets/5f830b7d-bb5b-4da7-a3c9-3450cb76a650)
 
-Such code is also available on GitHub
-
-https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65
+Such code is also [available on Github](https://github.com/NDZL/A14-CHALLENGER/blob/cb12b2f9f640f3a0127e3b19e5146f99924337ad/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L65)
 
 The key actions are
 - Create an instance of the CredentialManager
