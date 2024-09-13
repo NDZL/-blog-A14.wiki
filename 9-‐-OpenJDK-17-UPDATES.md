@@ -40,7 +40,7 @@ In the following lines, I explore some of these changes by comparing the behavio
 
 To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules aligned to the respective language versions
 
-Module 'app', targeting API 34
+Module 'app', targeting API 34 with reference source code here https://github.com/NDZL/A14-CHALLENGER/blob/master/app/src/main/java/com/ndzl/a14challenger/RegexStressTest.java
 
 ![image](https://github.com/user-attachments/assets/29bca10f-6ea7-489c-9b46-025b01244275)
 
@@ -50,7 +50,7 @@ be mindful also to set
 
 
 
-Module 'oldApiTarget', targeting API 27
+Module 'oldApiTarget', targeting API 27 with reference code here https://github.com/NDZL/A14-CHALLENGER/blob/master/oldApiTarget/src/main/java/com/ndzl/a14oldtarget/OldTargetRegexStressTest.java
 
 ![image](https://github.com/user-attachments/assets/0492b8b9-b2da-4685-bbdf-e1fc827fc250)
 
