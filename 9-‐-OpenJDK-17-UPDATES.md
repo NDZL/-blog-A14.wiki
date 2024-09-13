@@ -33,16 +33,16 @@ You'll get different exceptions when targeting:
 - Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
 - Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
 
-Code reference https://github.com/NDZL/A14-CHALLENGER/blob/a58652d3d4884e13d4e1d53d1afc1ff9fd76a4c2/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L418
+[UUID Code reference](https://github.com/NDZL/A14-CHALLENGER/blob/a58652d3d4884e13d4e1d53d1afc1ff9fd76a4c2/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L418)
 
 ### Regex
 I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but it also involves how regular expressions raise exceptions.
 
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
-To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules aligned to the respective language versions
+To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules aligned to the respective language versions.
 
-Module 'app', targeting API 34 with reference source code here https://github.com/NDZL/A14-CHALLENGER/blob/master/app/src/main/java/com/ndzl/a14challenger/RegexStressTest.java
+Module 'app', targeting API 34 [with this reference code](https://github.com/NDZL/A14-CHALLENGER/blob/master/app/src/main/java/com/ndzl/a14challenger/RegexStressTest.java)
 
 ![image](https://github.com/user-attachments/assets/29bca10f-6ea7-489c-9b46-025b01244275)
 
@@ -52,7 +52,7 @@ be mindful also to set
 
 
 
-Module 'oldApiTarget', targeting API 27 with reference code here https://github.com/NDZL/A14-CHALLENGER/blob/master/oldApiTarget/src/main/java/com/ndzl/a14oldtarget/OldTargetRegexStressTest.java
+Module 'oldApiTarget', targeting API 27 [with this reference code](https://github.com/NDZL/A14-CHALLENGER/blob/master/oldApiTarget/src/main/java/com/ndzl/a14oldtarget/OldTargetRegexStressTest.java)
 
 ![image](https://github.com/user-attachments/assets/0492b8b9-b2da-4685-bbdf-e1fc827fc250)
 
@@ -75,6 +75,7 @@ This Java snippet, for instance, returns the same exception in both JDK 8 and 17
 ![image](https://github.com/user-attachments/assets/0b206081-4c24-4e7b-bd14-da8efbacf7d1)
 
 On the converse, the following piece of code returns a different exception at a lower level
+
 ![image](https://github.com/user-attachments/assets/db44ff8a-e1cb-4801-a495-ff7280f020b2)
 
 JDK 17: 
