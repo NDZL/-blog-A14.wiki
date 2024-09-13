@@ -23,6 +23,19 @@ The most relevant changes could affect
 - UUID handling
 - Regular Expressions: changes about IllegalArgumentException.
 
+
+### UUIDs
+For the following input string, for instance,
+
+![image](https://github.com/user-attachments/assets/0f175ad5-4082-45c4-aaba-b6b06bd014da)
+
+You'll get different exceptions when targeting:
+- Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
+- Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
+
+### Regex
+I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but it also involves how regular expressions raise exceptions.
+
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
 To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules, aligned to the respective language versions
@@ -43,16 +56,4 @@ Running a similar code in native Java, returns a different exception and is like
 
 ![image](https://github.com/user-attachments/assets/15d2e2e4-9802-43ed-9856-f15490284e0b)
 
-
-### UUIDs
-For the following input string, for instance,
-
-![image](https://github.com/user-attachments/assets/0f175ad5-4082-45c4-aaba-b6b06bd014da)
-
-You'll get different exceptions when targeting:
-- Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
-- Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
-
-### Regex
-I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but it also involves how regular expressions raise exceptions.
 
