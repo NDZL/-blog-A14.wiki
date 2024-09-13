@@ -13,6 +13,7 @@ This is achieved by more granular permissions for screen sharing, allowing users
 
     
 ***
+`Quoting the article`
 Apps that use the MediaProjection APIs are capable of **starting app screen sharing without any code changes**. However, it’s important to test your app to ensure that the screen sharing experience works as intended, since the user flow changes with this new behavior. Previously, the user would stay in the host app after the permission dialog. With app screen sharing the user is not returned to the host app, but the target app to be shared is launched instead. If the target app was already running in foreground (e.g. in multi window mode), then it simply becomes the top focused app.
 
 ***
