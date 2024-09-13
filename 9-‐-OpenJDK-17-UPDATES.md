@@ -35,6 +35,13 @@ Module 'oldApiTarget', targeting API 27
 
 ![image](https://github.com/user-attachments/assets/0492b8b9-b2da-4685-bbdf-e1fc827fc250)
 
+Unfortunately, at the time of writing, Kotlin is not leveraging JDK17 for Regex APIs, due to compatibility reasons, according to some online sources.
+
+![image](https://github.com/user-attachments/assets/109cafd1-48d4-49bf-a0be-141f9949ace2)
+
+Running a similar code in native Java, returns a different exception and is likely aligned to JDK17, given the module settings above.
+
+![image](https://github.com/user-attachments/assets/15d2e2e4-9802-43ed-9856-f15490284e0b)
 
 
 ### UUIDs
