@@ -9,3 +9,7 @@ Android 14 introduces a new API for app screen sharing, enabling users to share 
 
 This is achieved by more granular permissions for screen sharing, allowing users to grant specific apps access to capture their screen content. It means users can choose which apps can record or share their screen, preventing unauthorized access and protecting sensitive information.
 
+[This Google documentation](https://developer.android.com/about/versions/14/features/app-screen-sharing)  is a good starting point.
+
+
+
