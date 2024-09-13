@@ -78,7 +78,11 @@ On the converse, the following piece of code returns a different exception at a 
 JDK 17: 
 ![image](https://github.com/user-attachments/assets/a64f2f8b-9ac4-47f9-abaf-82bd59de8295)
 
-JDK 8:
+JDK 8: 
+![image](https://github.com/user-attachments/assets/eed8469d-6c87-48f3-aa5a-ccef55b5cfa8)
+
+Such were examples I could generate by myself with AI support. 
+Google is not sharing specific code snippets that might further fit the adoption of the new JDK 17. I'm going to update this section for any new reference I come across.
 
 
 
