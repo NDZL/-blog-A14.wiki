@@ -38,13 +38,13 @@ I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but
 
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
-To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules, aligned to the respective language versions
+To compare the different behaviors of JDK 17 vs. JDK 8, I used two different modules aligned to the respective language versions
 
 Module 'app', targeting API 34
 
 ![image](https://github.com/user-attachments/assets/29bca10f-6ea7-489c-9b46-025b01244275)
 
-be mindful to also set
+be mindful also to set
 
 ![image](https://github.com/user-attachments/assets/e5c93dbd-d45a-4702-948d-4947551e6c79)
 
@@ -58,14 +58,14 @@ Unfortunately, at the time of writing, Kotlin is not leveraging JDK17 for Regex 
 
 ![image](https://github.com/user-attachments/assets/109cafd1-48d4-49bf-a0be-141f9949ace2)
 
-Running a similar code in native Java, returns a different exception and is likely aligned to JDK17, given the module settings above.
+Running a similar code in native Java returns a different exception and is likely aligned to JDK17, given the module settings above.
 
 ![image](https://github.com/user-attachments/assets/15d2e2e4-9802-43ed-9856-f15490284e0b)
 
 
 #### Regex exceptions linked to Group references
 
-This Java snippet for instance, returns the same exception in both JDK 8 and 17
+This Java snippet, for instance, returns the same exception in both JDK 8 and 17
 
 ![image](https://github.com/user-attachments/assets/cad93717-4cf3-4f6b-8734-59b6622e5864)
 
