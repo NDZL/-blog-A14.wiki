@@ -44,6 +44,11 @@ Module 'app', targeting API 34
 
 ![image](https://github.com/user-attachments/assets/29bca10f-6ea7-489c-9b46-025b01244275)
 
+be mindful to also set
+
+![image](https://github.com/user-attachments/assets/75f0d33d-3755-4f25-88dc-cdf8db7492f6)
+
+
 Module 'oldApiTarget', targeting API 27
 
 ![image](https://github.com/user-attachments/assets/0492b8b9-b2da-4685-bbdf-e1fc827fc250)
