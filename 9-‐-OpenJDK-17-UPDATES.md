@@ -33,6 +33,8 @@ You'll get different exceptions when targeting:
 - Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
 - Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
 
+Code reference https://github.com/NDZL/A14-CHALLENGER/blob/a58652d3d4884e13d4e1d53d1afc1ff9fd76a4c2/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L418
+
 ### Regex
 I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but it also involves how regular expressions raise exceptions.
 
