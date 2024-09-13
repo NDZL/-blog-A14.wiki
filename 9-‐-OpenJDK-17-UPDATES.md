@@ -21,6 +21,7 @@ The most relevant changes could affect
 - Text Blocks: Improved handling of multi-line strings. Appreciate the improvement [here.](https://openjdk.org/jeps/378)
 
 - UUID handling
+- Regular Expressions: changes about IllegalArgumentException.
 
 In the following lines, I explore some of these changes by comparing the behavior of two apps that were built with different target API levels.
 
@@ -29,7 +30,10 @@ For the following input string, for instance,
 
 ![image](https://github.com/user-attachments/assets/0f175ad5-4082-45c4-aaba-b6b06bd014da)
 
-you'll get different exceptions when targeting:
+You'll get different exceptions when targeting:
 - Android 11 (aligned to Java8): a `java.lang.IllegalStateException` is raised,  `Caused by: java.lang.NumberFormatException: For input string: " 123e4567" under radix 16`. So it's inovking another exception type and misleading the developer.
 - Android 14: a `java.lang.IllegalStateException` is raised, `Caused by: java.lang.IllegalArgumentException: UUID string too large`. This is focused on the UUID API and might be more meaningful to the developer.
+
+### Regex
+I've already mentioned the `java.lang.IllegalStateException` regarding UUID, but it also involves how regular expressions raise exceptions.
 
