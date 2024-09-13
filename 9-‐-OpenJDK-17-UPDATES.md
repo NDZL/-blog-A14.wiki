@@ -63,3 +63,14 @@ Running a similar code in native Java, returns a different exception and is like
 ![image](https://github.com/user-attachments/assets/15d2e2e4-9802-43ed-9856-f15490284e0b)
 
 
+#### Regex exceptions linked to Group references
+
+This Java snippet for instance, returns the same exception in both JDK 8 and 17
+
+![image](https://github.com/user-attachments/assets/cad93717-4cf3-4f6b-8734-59b6622e5864)
+
+
+![image](https://github.com/user-attachments/assets/0b206081-4c24-4e7b-bd14-da8efbacf7d1)
+
+
+
