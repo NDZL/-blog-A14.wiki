@@ -576,7 +576,7 @@ Google is not sharing specific code snippets that might further fit the adoption
 <a name="enterprise"></a>
 
 ## Android for Enterprise
-With [this article](https://developer.android.com/work/versions/android-14), Google is sharing what news is coming with Android 14 regarding the Enterprise APIs.
+Finally, with [this article](https://developer.android.com/work/versions/android-14), Google is sharing what news is coming with Android 14 regarding the Enterprise APIs. Two main topics got updates:
 * Contacts: two new fields allow personal apps to list all work profile contacts and phone numbers as long as the cross-profile contacts policy in DevicePolicyManager allows it.
 * Ultra Wideband: UWB is a radio technology that can use a very low energy level for short-range, high-bandwidth communications over a large portion of the radio spectrum. Starting in Android 14 (API level 34), a device or profile owner can disallow UWB on an organization-owned device by applying the [DISALLOW_ULTRA_WIDEBAND_RADIO](https://developer.android.com/reference/android/os/UserManager#DISALLOW_ULTRA_WIDEBAND_RADIO) user restriction with [DevicePolicyManager.addUserRestriction()](https://developer.android.com/reference/android/app/admin/DevicePolicyManager#addUserRestriction(android.content.ComponentName,%20java.lang.String)).
 
