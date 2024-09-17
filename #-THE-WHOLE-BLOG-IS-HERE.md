@@ -602,6 +602,6 @@ Check the complete list here
 
 
 
-Thanks for choosing Zebra, and... Happy Coding!
+**Thanks for choosing Zebra, and... Happy Coding!**
 
-Nicola De Zolt L.
+**Nicola De Zolt L.**
