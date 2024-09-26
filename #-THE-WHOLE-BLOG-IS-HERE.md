@@ -80,7 +80,7 @@ Compatibility: Developers need to ensure their apps are compatible with Android 
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
 and also here specifically for Android 14: [https://developer.android.com/about/versions/14/reference/compat-framework-changes ](https://developer.android.com/about/versions/14/reference/compat-framework-changes ).
 
-Overall, the compatibility framework offers several advantages:
+Overall, the compatibility framework offers several advantages. It allows to:
 - Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
 - Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
 - Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
