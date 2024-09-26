@@ -75,8 +75,9 @@ Furthermore, if Play Protect is enabled, you might also see this prompt (documen
 ![image](https://github.com/user-attachments/assets/e0f863d5-2751-46e3-a800-c7c5015ca8e2)
 
   
-**Implications for Developers and Best Practices**—
-Compatibility: Developers need to ensure their apps are compatible with Android 14. This may involve updating existing code, using compatibility libraries, or providing alternative implementations for older Android versions.
+**Implications for Developers and Best Practices**—Compatibility
+
+Developers need to ensure their apps are compatible with Android 14. This may involve updating existing code, using compatibility libraries, or providing alternative implementations for older Android versions.
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
 and also here specifically for Android 14: [https://developer.android.com/about/versions/14/reference/compat-framework-changes ](https://developer.android.com/about/versions/14/reference/compat-framework-changes ).
 
