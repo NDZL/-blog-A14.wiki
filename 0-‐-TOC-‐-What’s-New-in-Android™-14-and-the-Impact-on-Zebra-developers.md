@@ -8,29 +8,31 @@ This blog post is your guide to navigating the Android 14 landscape. I'll explor
 
 Here is the list of topics I'm going to dive into.
 
-`  **SECURITY FEATURES AFFECTING ALL APPS** ` 
-`  ` 
-` - [Minimum installable target API level](#mintargetapi) ` 
-`  ` 
-` **SECURITY FEATURES AFFECTING APPS TARGETING API LEVEL 34+** ` 
-`  ` 
-` - [Credential Manager](#credman) ` 
-` - [Screenshot detection](#screendetect) ` 
-` - [Restrictions to implicit and pending intents](#intentrestrict) ` 
-` - [Restrictions on background work](#bgwrestrict) ` 
-`  ` 
-` **PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS** ` 
-` - [Schedule exact alarms are denied by default](#exactalarms) ` 
-` - [Queued Broadcasts](#queuedbroadcasts) ` 
-`  ` 
-` **PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+** ` 
-` - [Typed Foreground Services](#fgstyperequired) ` 
-` - [OpenJDK17](#openjdk17) ` 
-`  ` 
-` **ANDROID 14 FOR ENTERPRISE** ` 
-` - [What's new for enterprise](#enterprise) ` 
-`  ` 
-` [Conclusions](#conclusion) ` 
+```
+**SECURITY FEATURES AFFECTING ALL APPS**
+
+- [Minimum installable target API level](#mintargetapi)
+
+**SECURITY FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
+
+- [Credential Manager](#credman)
+- [Screenshot detection](#screendetect)
+- [Restrictions to implicit and pending intents](#intentrestrict)
+- [Restrictions on background work](#bgwrestrict)
+
+**PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS**
+- [Schedule exact alarms are denied by default](#exactalarms)
+- [Queued Broadcasts](#queuedbroadcasts)
+
+**PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
+- [Typed Foreground Services](#fgstyperequired)
+- [OpenJDK17](#openjdk17)
+
+**ANDROID 14 FOR ENTERPRISE**
+- [What's new for enterprise](#enterprise)
+
+**[Conclusions](#conclusion)**
+```
 
 Notes to the reader.
 * All blog code was developed and tested on Zebra AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04 BSP.
