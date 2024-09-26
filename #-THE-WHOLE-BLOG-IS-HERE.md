@@ -85,7 +85,7 @@ Furthermore, when you build an Android app, you have three settings that determi
 * _targetSdk_ - This is like setting the stage for your app's performance. It tells the system which Android version your app is designed for. The system might adjust its behavior to ensure your app runs smoothly on that version.
 * _minSdk_ - It specifies the minimum Android version required to install and run your app. Devices with older versions won't be able to run it. 
 
-The important thing is that you can update these settings independently. For example, you can use a newer compileSdk to access the latest tools while keeping your targetSdk the same to avoid potential compatibility issues.
+You can update these settings independently. For example, you can use a newer compileSdk to access the latest tools while keeping your targetSdk the same to avoid potential compatibility issues.
 
 Overall, the compatibility framework offers several advantages. It allows to:
 - Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
