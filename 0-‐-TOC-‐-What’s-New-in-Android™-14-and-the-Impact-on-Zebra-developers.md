@@ -9,7 +9,7 @@ This blog post is your guide to navigating the Android 14 landscape. I'll explor
 Here is the list of topics I'm going to dive into.
 
 ```
-**SECURITY FEATURES AFFECTING ALL APPS**
+<b>SECURITY FEATURES AFFECTING ALL APPS</b>
 
 - [Minimum installable target API level](#mintargetapi)
 
