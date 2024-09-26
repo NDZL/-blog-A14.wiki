@@ -80,7 +80,13 @@ Compatibility: Developers need to ensure their apps are compatible with Android 
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
 and also here specifically for Android 14: [https://developer.android.com/about/versions/14/reference/compat-framework-changes ](https://developer.android.com/about/versions/14/reference/compat-framework-changes ).
 
-When you build an Android app, you have three settings that determine how it interacts with different Android versions:
+Overall, the compatibility framework offers several advantages:
+- Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
+- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
+- Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
+- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root causes in the log output quickly.
+
+Furthermore, when you build an Android app, you have three settings that determine how it interacts with different Android versions:
 * _compileSdk_ - This is like choosing your toolbox. It determines which Android version's tools and APIs you can use to build your app. A higher compileSdk gives you access to newer features and functionalities.
 * _targetSdk_ - This is like setting the stage for your app's performance. It tells the system which Android version your app is designed for. The system might adjust its behavior to ensure your app runs smoothly on that version.
 * _minSdk_ - It specifies the minimum Android version required to install and run your app. Devices with older versions won't be able to run it. 
@@ -115,12 +121,6 @@ To clear the exception, explicitly grant the Manifest permission FOREGROUND_SERV
 
  
 Try it, and your app will be back on track! This tells you that when you upgrade your app to target API34, you’ll need to touch the Manifest.xml in the permissions section.
-
-Overall, the compatibility framework offers several advantages:
-- Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
-- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
-- Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
-- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root causes in the log output quickly.
 
 Key Takeaway: To combat malware that often targets older Android versions, Android 14 raises the minimum installable target API level: users are prevented from installing apps targeting API levels below 23 according to the standard workflow. However, proper workarounds are provided for developing purposes to allow installation and testing. Also, on devices upgrading to Android 14, apps with a targetSdkVersion lower than 23 will remain installed. 
 This move encourages developers to keep their apps up-to-date with the latest security and privacy practices, safeguarding users from potential threats. This change is a significant step towards improving the overall Android ecosystem for users and developers.
