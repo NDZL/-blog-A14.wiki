@@ -80,18 +80,18 @@ Compatibility: Developers need to ensure their apps are compatible with Android 
 Proactively test your old app leveraging Android’s Compatibility Framework Tools introduced here [https://developer.android.com/guide/app-compatibility/test-debug#](https://developer.android.com/guide/app-compatibility/test-debug) 
 and also here specifically for Android 14: [https://developer.android.com/about/versions/14/reference/compat-framework-changes ](https://developer.android.com/about/versions/14/reference/compat-framework-changes ).
 
-Overall, the compatibility framework offers several advantages. It allows to:
-- Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
-- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
-- Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
-- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root causes in the log output quickly.
-
 Furthermore, when you build an Android app, you have three settings that determine how it interacts with different Android versions:
 * _compileSdk_ - This is like choosing your toolbox. It determines which Android version's tools and APIs you can use to build your app. A higher compileSdk gives you access to newer features and functionalities.
 * _targetSdk_ - This is like setting the stage for your app's performance. It tells the system which Android version your app is designed for. The system might adjust its behavior to ensure your app runs smoothly on that version.
 * _minSdk_ - It specifies the minimum Android version required to install and run your app. Devices with older versions won't be able to run it. 
 
 The important thing is that you can update these settings independently. For example, you can use a newer compileSdk to access the latest tools while keeping your targetSdk the same to avoid potential compatibility issues.
+
+Overall, the compatibility framework offers several advantages. It allows to:
+- Test targeted changes without actually changing the app's targetSdkVersion. You can use the toggles to force-enable specific targeted behavior changes to evaluate the impact on your existing app.
+- Focus your testing on specific changes only. Rather than addressing all targeted changes simultaneously, the toggles let you turn off all targeted changes except the ones you want to test against.
+- Manage toggles through adb. You can use adb commands to turn the toggleable changes in your automated test environment on and off.
+- Debug faster using standard change IDs. Toggleable changes each have a unique ID and name that you can use to debug root causes in the log output quickly.
 
 For instance, let’s exercise the permission type for FGS in Android 14. When targeting API 34+, this feature requires that the app Manifest holds a specific permission type.
 
