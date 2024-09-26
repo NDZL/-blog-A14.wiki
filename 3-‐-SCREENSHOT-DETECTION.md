@@ -1,4 +1,3 @@
-
 <br>
 
 <a name="screendetect"></a>
@@ -7,11 +6,9 @@
 
 In Android 14, Google introduced a significant change in how apps can detect screenshots being taken on the device. Previously, apps could broadly monitor for screenshots using the ACTION_USER_PRESENT broadcast. However, in Android 14, this capability is restricted to enhance user privacy and security. This change aims to prevent apps from indiscriminately tracking user activity and potentially compromising sensitive information captured in screenshots. This privacy-preserving API invokes a callback and displays a toast message when the user takes a screenshot while an app activity is visible.  [The backgrounds are explained here](https://developer.android.com/about/versions/14/features/screenshot-detection)
 
-Specific Use Cases Allowed: While general screenshot detection is restricted, Android 14 provides a new API, `onScreenshotTaken()`, within the Activity class, allowing apps to detect screenshots only within their own app's bounds. This means an app can be notified when a screenshot of its content is explicitly taken. By limiting screenshot detection to an app's content, Android 14 also reduces the risk of malicious apps monitoring screenshots containing sensitive data from other apps. 
+**Specific Use Cases Allowed**-While general screenshot detection is restricted, Android 14 provides a new API, `onScreenshotTaken()`, within the Activity class, allowing apps to detect screenshots only within their own app's bounds. This means an app can be notified when a screenshot of its content is explicitly taken. By limiting screenshot detection to an app's content, Android 14 also reduces the risk of malicious apps monitoring screenshots containing sensitive data from other apps. 
 
 It's worth noting that Zebra provided Administrators with a way to prevent screenshots starting with Mx5.0. See [Techdocs/#screen-shot-enabledisable](https://techdocs.zebra.com/stagenow/2-4/csp/display/#screen-shot-enabledisable) if you need to extend the Android 14 feature about screenshot limitation to previous platforms.
-
-Specific Use Cases: The new onScreenshotTaken() API provides a secure and controlled mechanism for apps that require screenshot detection within their bounds. 
 
 Examples
 - My app detects a screenshot taken **manually** by pressing the power button and the volume down
