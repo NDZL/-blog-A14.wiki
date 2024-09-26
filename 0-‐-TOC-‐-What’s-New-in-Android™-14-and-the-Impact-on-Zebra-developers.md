@@ -8,29 +8,29 @@ This blog post is your guide to navigating the Android 14 landscape. I'll explor
 
 Here is the list of topics I'm going to dive into.
 
-**SECURITY FEATURES AFFECTING ALL APPS**
-
-- [Minimum installable target API level](#mintargetapi)
-
-**SECURITY FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
-
-- [Credential Manager](#credman)
-- [Screenshot detection](#screendetect)
-- [Restrictions to implicit and pending intents](#intentrestrict)
-- [Restrictions on background work](#bgwrestrict)
-
-**PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS**
-- [Schedule exact alarms are denied by default](#exactalarms)
-- [Queued Broadcasts](#queuedbroadcasts)
-
-**PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
-- [Typed Foreground Services](#fgstyperequired)
-- [OpenJDK17](#openjdk17)
-
-**ANDROID 14 FOR ENTERPRISE**
-- [What's new for the enterprise](#enterprise)
-
-**[Conclusions](#conclusion)**
+&nbsp;&nbsp;&nbsp;&nbsp;**SECURITY FEATURES AFFECTING ALL APPS**
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;- [Minimum installable target API level](#mintargetapi)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;**SECURITY FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;- [Credential Manager](#credman)
+&nbsp;&nbsp;&nbsp;&nbsp;- [Screenshot detection](#screendetect)
+&nbsp;&nbsp;&nbsp;&nbsp;- [Restrictions to implicit and pending intents](#intentrestrict)
+&nbsp;&nbsp;&nbsp;&nbsp;- [Restrictions on background work](#bgwrestrict)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;**PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS**
+&nbsp;&nbsp;&nbsp;&nbsp;- [Schedule exact alarms are denied by default](#exactalarms)
+&nbsp;&nbsp;&nbsp;&nbsp;- [Queued Broadcasts](#queuedbroadcasts)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;**PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
+&nbsp;&nbsp;&nbsp;&nbsp;- [Typed Foreground Services](#fgstyperequired)
+&nbsp;&nbsp;&nbsp;&nbsp;- [OpenJDK17](#openjdk17)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;**ANDROID 14 FOR ENTERPRISE**
+&nbsp;&nbsp;&nbsp;&nbsp;- [What's new for enterprise](#enterprise)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;[Conclusions](#conclusion)
 
 * All blog code was developed and tested on Zebra AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04 BSP.
 * Reference code is found here [https://github.com/ZebraDevs/A14-CHALLENGER](https://github.com/ZebraDevs/A14-CHALLENGER)
