@@ -20,7 +20,7 @@ Here is the list of topics I'm going to dive into.
 > - [Restrictions on background work](#bgwrestrict)
 > 
 > **PERFORMANCE AND CORE FEATURES AFFECTING ALL APPS**
-> - [Schedule exact alarms are denied by default](#exactalarms)
+> - [On Exact Alarms](#exactalarms)
 > - [Queued Broadcasts](#queuedbroadcasts)
 > 
 > **PERFORMANCE AND CORE FEATURES AFFECTING APPS TARGETING API LEVEL 34+**
