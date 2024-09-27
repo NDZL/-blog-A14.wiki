@@ -430,10 +430,17 @@ Once scheduled, alarms are managed by the OS, so you can even list them `adb she
 
 ![image](https://github.com/user-attachments/assets/e025cff8-5e5c-4637-818e-292d7a2a1fc5)
 
-From a debugger perspective, you'll see this
+From a debugging perspective, you'll see this.
+
+In the code, I set 8.000ms as the trigger delay
+
+![image](https://github.com/user-attachments/assets/c2117449-cbf3-48b1-bb45-98880cad2e31)
+
+and this is when it was actually fired (8.025ms later)
 
 ![image](https://github.com/user-attachments/assets/e1ecd653-5827-4f91-80f0-323fa1083bea)
 
+In a nutshell, I've shown how you should tweak your code to keep on using exact alarms.
 
 <br>
 
