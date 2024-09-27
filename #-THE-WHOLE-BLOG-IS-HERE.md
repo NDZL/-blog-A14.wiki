@@ -225,10 +225,10 @@ Here, I did some experimenting with it.
 ![image](https://github.com/user-attachments/assets/64147d83-e08c-4f2f-b357-46cd4af224b8)
 
   - If you are using Android's debug certificate, get the SHA1 signature with this command from the project console ` ./gradlew signingReport  `
-  - for a production keystore, use 'keytool -keystore <path-to-debug-or-production-keystore> -list -v'
+  - for a production keystore, use `keytool -keystore <path-to-debug-or-production-keystore> -list -v`
 
 - with that information, Google Cloud creates a ClientID for Android, and that's the string you need to paste in the Kotlin code
-- the same credentials must be used to log in as a Google Account in the Android device
+- the same credentials must be used to log in as a Google Account on the Android device
 
 With the proper setup in place, your sign-in workflow starts with this prompt
 
