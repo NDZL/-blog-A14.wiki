@@ -35,7 +35,7 @@ Here is the list of topics I'm going to dive into.
 Notes to the reader.
 * All blog code was developed and tested on Zebra AT_FULL_UPDATE_14-19-22.00-UG-U00-PRD-ATH-04 BSP.
 * Reference code is found here [https://github.com/ZebraDevs/A14-CHALLENGER](https://github.com/ZebraDevs/A14-CHALLENGER)
-* Text version 36
+* Text version 37
 * "Android™" is a trademark of Google LLC.
 
 <br>
@@ -251,7 +251,7 @@ Credential Manager in Android 14 marks a significant step towards a _passwordles
 
 In Android 14, Google introduced a significant change in how apps can detect screenshots being taken on the device. Previously, apps could broadly monitor for screenshots using the ACTION_USER_PRESENT broadcast. However, in Android 14, this capability is restricted to enhance user privacy and security. This change aims to prevent apps from indiscriminately tracking user activity and potentially compromising sensitive information captured in screenshots. This privacy-preserving API invokes a callback and displays a toast message when the user takes a screenshot while an app activity is visible.  [The backgrounds are explained here](https://developer.android.com/about/versions/14/features/screenshot-detection)
 
-**Specific Use Cases Allowed**-While general screenshot detection is restricted, Android 14 provides a new API, `onScreenshotTaken()`, within the Activity class, allowing apps to detect screenshots only within their own app's bounds. This means an app can be notified when a screenshot of its content is explicitly taken. By limiting screenshot detection to an app's content, Android 14 also reduces the risk of malicious apps monitoring screenshots containing sensitive data from other apps. 
+**Specific Use Cases Allowed**-While general screenshot detection is restricted, Android 14 provides a new API, `Activity.ScreenCaptureCallback`, within the Activity class, allowing apps to detect screenshots only within their own app's bounds. This means an app can be notified when a screenshot of its content is explicitly taken. By limiting screenshot detection to an app's content, Android 14 also reduces the risk of malicious apps monitoring screenshots containing sensitive data from other apps. 
 
 It's worth noting that Zebra provided Administrators with a way to prevent screenshots starting with Mx5.0. See [Techdocs/#screen-shot-enabledisable](https://techdocs.zebra.com/stagenow/2-4/csp/display/#screen-shot-enabledisable) if you need to extend the Android 14 feature about screenshot limitation to previous platforms.
 
@@ -269,7 +269,7 @@ Examples
 
     See the  [code using Media Projection here](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53)
 
-The changes to screenshot detection in Android 14 prioritize user privacy and security by restricting general screenshot monitoring. Developers must adapt their strategies for handling sensitive content and leverage the new onScreenshotTaken() API for specific use cases within their app's bounds. 
+The changes to screenshot detection in Android 14 prioritize user privacy and security by restricting general screenshot monitoring. Developers must adapt their strategies for handling sensitive content and leverage the new `Activity.ScreenCaptureCallback` API for specific use cases within their app's bounds. 
 Finally, to prevent taking screenshots at all, use this command
 
 `activity.getWindow().setFlags(LayoutParams.FLAG_SECURE, LayoutParams.FLAG_SECURE)`
@@ -617,9 +617,11 @@ Also, remember that Android 14 will be the final upgrade for SD660 chipset-based
 Check the complete list here
 
 ![image](https://github.com/user-attachments/assets/bc86fb0e-692c-4d1c-9693-bffe1aed7be1)
-
+![image](https://cxnt48.com/author?blogA14)
 
 
 **Thanks for choosing Zebra, and... Happy Coding!**
 
 **Nicola De Zolt L.**
+
+
