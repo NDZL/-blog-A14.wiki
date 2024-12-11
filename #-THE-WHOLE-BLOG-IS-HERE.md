@@ -265,7 +265,7 @@ Examples
     Note that the toast message is managed directly by the OS.  [Find the source code about this feature here](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/MainActivity2.kt#L260)
 
 
-- I also tried capturing the screen content via Media Projection (the sample app's button 'TAKE SCREENSHOT'). In that case, the app is **not** notified of the screens taken.
+- I also tried capturing the screen content via **Media Projection** (the sample app's button 'TAKE SCREENSHOT'). In that case, the app is **not** notified of the screens taken.
 
     See the  [code using Media Projection here](https://github.com/NDZL/A14-CHALLENGER/blob/3255579e50d2cb5e8f1c6b656719f5af8c15bb94/app/src/main/java/com/ndzl/a14challenger/ScreenCaptureService.kt#L53)
 
