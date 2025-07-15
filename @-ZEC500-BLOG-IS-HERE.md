@@ -15,7 +15,7 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 The repository is organized into two main branches, each targeting a specific use case:
 
   _THE EMBEDDED-QRCODE USE CASE_
-  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. Explore the details [here](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-embedded-qrcode-case)
+  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. Explore the details [here](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-embedded-qrcode-case).
 
   _THE OVERLAY-QRCODE USE CASE_
   - **zec500-overlay-service**  
@@ -24,6 +24,8 @@ The repository is organized into two main branches, each targeting a specific us
   A sample Kotlin consumer of the overlay service, demonstrating how to interact with and benefit from the overlay capabilities provided by the service module. Leverages both API sets exposed by the service.
   - **zec500-overlay-app-js**  
   A sample JavaScript consumer of the overlay service, exercising the Custom URI API.
+
+  All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
 ---
 
