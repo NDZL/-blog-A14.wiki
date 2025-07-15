@@ -33,9 +33,18 @@ The repository is organized into two main branches, each targeting a specific us
 
 
 
-### 1. Device Friendly Name Discovery
+### 1. WIFI P2P Device Friendly Name Discovery
 
-In `zec500-embedded-qrcode-standalone-fvm`, the `DeviceFriendlyNameDiscoverer` class leverages WiFi Direct APIs to gather device-friendly names and MAC addresses—a valuable capability for peer-to-peer and provisioning workflows.
+This is the core feature enabling the connection between a host and ZEC500. A DeviceFriendlyNameDiscoverer starts creating instances of a 
+`manager = (WifiP2pManager) context.getSystemService(context.WIFI_P2P_SERVICE);` and of a `channel = manager.initialize(context, getMainLooper(), null);`
+
+Later, when e.g. a fragment gets created, ensure the logic calls in a sequence the two following methods
+
+<img width="714" height="135" alt="image" src="https://github.com/user-attachments/assets/89f80688-90d9-4edd-a773-b3b8cb2df082" />
+
+
+
+In `zec500-embedded-qrcode-standalone-fvm`, the `DeviceFriendlyNameDiscoverer` class leverages WiFi Direct APIs to gather device-friendly names and MAC addresses—a valuable capability for peer-to-peer and provisioning workflows. 
 
 ```java
 public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
