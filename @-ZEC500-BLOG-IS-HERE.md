@@ -15,10 +15,7 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 The repository is organized into two main branches, each targeting a specific use case:
 
   _THE EMBEDDED USE CASE_
-  - **zec500-embedded-qrcode-standalone-fvm**  is the reference module.
-
-
-  A standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows.  
+  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows.  
 
   _THE OVERLAY USE CASE_
   - **zec500-overlay-service**  
