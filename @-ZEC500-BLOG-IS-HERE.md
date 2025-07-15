@@ -14,10 +14,10 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 
 The repository is organized into two main branches, each targeting a specific use case:
 
-  _THE EMBEDDED USE CASE_
+  _THE EMBEDDED-QRCODE USE CASE_
   - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows.  
 
-  _THE OVERLAY USE CASE_
+  _THE OVERLAY-QRCODE USE CASE_
   - **zec500-overlay-service**  
   The core overlay service module. It provides the underlying Android Service that can draw overlays—such as QR codes—on top of any app. This is the foundation for any application or module that requires persistent overlays.
   - **zec500-overlay-app-kotlin**  
