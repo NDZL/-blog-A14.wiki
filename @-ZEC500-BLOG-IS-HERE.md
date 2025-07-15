@@ -44,7 +44,7 @@ Later, when e.g. a fragment gets created, ensure the logic calls in a sequence t
 
 `initiateDiscovery()` is based on the the `manager.discoverPeers(...)` and implements a success/failure callback pattern. Be sure that WIFI radio is on, and that LOCATIONING SERVICES are on in order to successfully complete this step. Just granting the location permission to the app is not enough.
 
-`requestDeviceInfo` implements a trailing lambda that finally receives the WIFI P2P Device Friendly Name as follows
+`requestDeviceInfo` offers the WIFI P2P Device Friendly Name through a trailing lambda as follows
 
 ```java
 public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
