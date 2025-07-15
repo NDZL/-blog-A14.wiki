@@ -19,7 +19,7 @@ The repository is organized into two main branches, each targeting a specific us
 
   _THE OVERLAY-QRCODE USE CASE_
   - **zec500-overlay-service**  
-  The core overlay service module. It provides the underlying Android Service that can draw overlays—such as QR codes—on top of any app. This is the foundation for any application or module that requires persistent overlays. Exposes two API sets: a Service Intent API and a Custom URI API. 
+  The core overlay service module. It provides the underlying Android Service that can draw overlays—such as QR codes—on top of any app. This is the foundation for any application or module that requires persistent overlays. Exposes two API sets: a Service Intent API and a Custom URI API. Explore the datails [here](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-embedded-qrcode-case)
   - **zec500-overlay-app-kotlin**  
   A sample Kotlin consumer of the overlay service, demonstrating how to interact with and benefit from the overlay capabilities provided by the service module. Leverages both API sets exposed by the service.
   - **zec500-overlay-app-js**  
