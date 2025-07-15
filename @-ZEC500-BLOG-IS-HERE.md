@@ -27,7 +27,7 @@ The repository is organized into two main branches, each targeting a specific us
 
 ---
 
-## Key Features & Code Highlights
+## Key Features & Code Highlights for the _Embedded-QRCode_ case
 
 
 
@@ -98,6 +98,15 @@ Key architectural features include:
 - **Kotlin & Java Interoperability**: Both languages are used across modules, showcasing integration patterns.
 
 ---
+
+
+## Key Features & Code Highlights for the _Overlay-QRCode_ case
+
+
+
+
+---
+
 
 ## Usage Scenarios
 
