@@ -23,33 +23,15 @@ The repository is organized into two main branches, each targeting a specific us
   - **zec500-overlay-app-kotlin**  
   A sample Kotlin consumer of the overlay service, demonstrating how to interact with and benefit from the overlay capabilities provided by the service module. Leverages both API sets exposed by the service.
   - **zec500-overlay-app-js**  
-  A sample JavaScript consumer of the overlay service,
+  A sample JavaScript consumer of the overlay service, exercising the Custom URI API.
 
 ---
 
 ## Key Features & Code Highlights
 
-### 1. QR Code Generation
 
-Both the standalone app and overlay service generate QR codes using the ZXing library. Here’s how the overlay service accomplishes this:
 
-```java
-private Bitmap generateQrCode(String content) {
-    QRCodeWriter qrCodeWriter = new QRCodeWriter();
-    int width = 300, height = 400;
-    BitMatrix bitMatrix = qrCodeWriter.encode(content, BarcodeFormat.QR_CODE, width, height);
-    Bitmap bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.RGB_565);
-    for (int x = 0; x < width; x++)
-        for (int y = 0; y < height; y++)
-            bitmap.setPixel(x, y, bitMatrix.get(x, y) ? Color.BLACK : Color.WHITE);
-    return bitmap;
-}
-```
-In the standalone app, generated QR codes are simply displayed in the app’s UI, while in the overlay service, they are rendered in overlay windows visible atop all other apps.
-
----
-
-### 2. Device Friendly Name Discovery
+### 1. Device Friendly Name Discovery
 
 In `zec500-embedded-qrcode-standalone-fvm`, the `DeviceFriendlyNameDiscoverer` class leverages WiFi Direct APIs to gather device-friendly names and MAC addresses—a valuable capability for peer-to-peer and provisioning workflows.
 
@@ -68,6 +50,26 @@ public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
 }
 ```
 This feature is integrated into the UI via ViewModel and LiveData, so the user is always kept up-to-date.
+
+---
+
+### 2. QR Code Generation
+
+Both the standalone app and overlay service generate QR codes using the ZXing library. Here’s how the overlay service accomplishes this:
+
+```java
+private Bitmap generateQrCode(String content) {
+    QRCodeWriter qrCodeWriter = new QRCodeWriter();
+    int width = 300, height = 400;
+    BitMatrix bitMatrix = qrCodeWriter.encode(content, BarcodeFormat.QR_CODE, width, height);
+    Bitmap bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.RGB_565);
+    for (int x = 0; x < width; x++)
+        for (int y = 0; y < height; y++)
+            bitmap.setPixel(x, y, bitMatrix.get(x, y) ? Color.BLACK : Color.WHITE);
+    return bitmap;
+}
+```
+In the standalone app, generated QR codes are simply displayed in the app’s UI, while in the overlay service, they are rendered in overlay windows visible atop all other apps.
 
 ---
 
