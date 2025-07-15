@@ -62,6 +62,8 @@ public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
 ```
 This feature is integrated into the UI via ViewModel and LiveData, so the user is always kept up-to-date.
 
+For a broader WIFI P2P reference, visit https://developer.android.com/develop/connectivity/wifi/wifip2p
+
 ---
 
 ### 2. QR Code Generation
