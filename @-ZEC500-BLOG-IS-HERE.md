@@ -7,8 +7,8 @@ Welcome, developers! In this article, we’ll explore the ZebraDevs/ZEC500-DEV-U
 ## But - before you start - know the tools we've made available!
 
 Before moving on and starting a code-level integration, I'd like to remind you what's already available to achieve the same goal.
-- The `QR Code Generator (Demo App).apk` app (its icon on the launcher appears as "HCE") provides a way to generate a QR code for wireless connection to ZEC500 from a host device.  **<= In this first blog's edition, I'll cover how to perform the same action programmatically, directly in your app.**
-- The `com.zebra.wirelessconnect.*.apk` app runs instead on the host device and is used to frame/scan the QRcode generated on ZEC500 and is then used to begin and end the wireless connection workflow.
+- The `QR Code Generator (Demo App).apk` app (its icon on the launcher appears as "HCE") provides a way to generate a QR code for wireless connection to ZEC500 from a host device.  **<== In this first blog's edition, I'll cover how to perform the same action programmatically, directly in your app.**
+- The `com.zebra.wirelessconnect.*.apk` app runs instead on the host device and is used to frame/scan the QRcode generated on ZEC500 and is then used to begin and end the wireless connection workflow. **<== In the meantime, we are working to also expose this feature through APIs!** Stay tuned!
 
 ## Project Overview & Structure
 
