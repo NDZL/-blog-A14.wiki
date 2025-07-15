@@ -42,9 +42,9 @@ Later, when e.g. a fragment gets created, ensure the logic calls in a sequence t
 
 <img width="714" height="135" alt="image" src="https://github.com/user-attachments/assets/89f80688-90d9-4edd-a773-b3b8cb2df082" />
 
+`initiateDiscovery()` is based on the the `manager.discoverPeers(...)` and implements a success/failure callback pattern. Be sure that WIFI radio is on, and that LOCATIONING SERVICES are on in order to successfully complete this step. Just granting the location permission to the app is not enough.
 
-
-In `zec500-embedded-qrcode-standalone-fvm`, the `DeviceFriendlyNameDiscoverer` class leverages WiFi Direct APIs to gather device-friendly names and MAC addresses—a valuable capability for peer-to-peer and provisioning workflows. 
+`requestDeviceInfo` implements a trailing lambda that finally receives the WIFI P2P Device Friendly Name as follows
 
 ```java
 public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
