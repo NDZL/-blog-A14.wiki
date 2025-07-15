@@ -10,12 +10,17 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 - The `QR Code Generator (Demo App).apk` app (its icon on the launcher appears as "HCE") provides a way to generate a QR code for wireless connection to ZEC500 from a host device.  **<== In this first blog's edition, I'll cover how to perform the same action programmatically, directly in your app.**
 - The `com.zebra.wirelessconnect.*.apk` app runs instead on the host device and is used to frame/scan the QRcode generated on ZEC500 and is then used to begin and end the wireless connection workflow. **<== In the meantime, we are working to also expose this feature through APIs!** Stay tuned!
 
-## Project Overview & Structure
+## Generating the connection QRcode - Project Overview & Structure
 
-The repository is organized into three main modules, each targeting a specific use case:
+The repository is organized into two main branches, each targeting a specific use case:
 
-- **zec500-embedded-qrcode-standalone-fvm**  
+THE EMBEDDED USE CASE
+- **zec500-embedded-qrcode-standalone-fvm**  is the reference module.
+
+
   A standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows.  
+
+THE OVERLAY USE CASE
 - **zec500-overlay-service**  
   The core overlay service module. It provides the underlying Android Service that can draw overlays—such as QR codes—on top of any app. This is the foundation for any application or module that requires persistent overlays.
 - **zec500-overlay-app**  
