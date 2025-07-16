@@ -124,10 +124,10 @@ Here is code linked to a button: it simply assigns the custom URI to a frame's _
   
 <img width="664" height="266" alt="image" src="https://github.com/user-attachments/assets/20ce0291-e9fe-4049-91d9-eb9658f9bca3" />
 
-an its effect on a Zebra EM45 running Android 14 and Chrome v138; note (right side picture) that since the overlay comes from a service, it is displayed on top of any other app or launcher
+an its effect on a Zebra ZEC500 running Android 14 and Chrome v131; note (right side picture) that since the overlay comes from a service, it is displayed on top of any other app or launcher
 
-<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/d8d5cd72-2658-4766-ae18-f325e136a773" />  
-<img width="262" height="243" alt="image" src="https://github.com/user-attachments/assets/be01d7e4-d1a5-4641-b716-c0da3a49204f" />
+<img width="350" height="260" alt="image" src="https://github.com/user-attachments/assets/92e29c91-04b2-4662-9fc8-6d7e141ac3ad" /> 
+<img width="350" height="260" alt="image" src="https://github.com/user-attachments/assets/3d1b3f3a-ca23-4f9d-a80f-349ace6e204f" />
 
 
 
