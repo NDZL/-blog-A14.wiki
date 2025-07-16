@@ -120,7 +120,7 @@ Key architectural features include:
 
   In this case only the Custom URI method can be leveraged to access the service. Browsers security features only allow URI redirections following up a user's interaction with the application. So, pressing a button is ok an will display the QRCode.
 
-Here is code code linked to a button: it simply assigns the custom URI to a frame's _src_ field.
+Here is code linked to a button: it simply assigns the custom URI to a frame's _src_ field. ([Full code here](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-app-js/zec500-pairingQrCode-CustomURI.html))
   
 <img width="664" height="266" alt="image" src="https://github.com/user-attachments/assets/20ce0291-e9fe-4049-91d9-eb9658f9bca3" />
 
