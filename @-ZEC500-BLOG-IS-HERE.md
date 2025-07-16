@@ -72,7 +72,7 @@ For a broader WIFI P2P reference, visit https://developer.android.com/develop/co
 
 ### 2. QR Code Generation
 
-Both the standalone app and overlay service generate QR codes using the ZXing library. Here’s how the overlay service accomplishes this:
+Both the standalone app and overlay service generate QR codes using the ZXing library. Here’s how to accomplish the task:
 
 ```java
 private Bitmap generateQrCode(String content) {
