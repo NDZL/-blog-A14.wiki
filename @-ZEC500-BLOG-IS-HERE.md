@@ -44,7 +44,7 @@ Later, when e.g. a fragment gets created, ensure the logic calls in a sequence t
 
 `initiateDiscovery()` is based on the the `manager.discoverPeers(...)` and implements a success/failure callback pattern. Be sure that WIFI radio is on, and that LOCATIONING SERVICES are on in order to successfully complete this step. Just granting the location permission to the app is not enough.
 
-`requestDeviceInfo` offers the WIFI P2P Device Friendly Name through a trailing lambda as follows
+`requestDeviceInfo` offers the WIFI P2P Device Friendly Name in this way
 
 ```java
 public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
@@ -60,6 +60,27 @@ public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
     });
 }
 ```
+
+which can be consumed like this
+
+```java
+                manager.requestDeviceInfo(channel, new WifiP2pManager.DeviceInfoListener() {
+                    @Override
+                    public void onDeviceInfoAvailable(WifiP2pDevice wifiP2pDevice) {
+
+                        if (wifiP2pDevice != null) {
+                            wifiMacAddress = wifiP2pDevice.deviceAddress;
+                            devName = wifiP2pDevice.deviceName;
+                            Log.i("requestDeviceInfo", "DEVICE FRIENDLY NAME: "+devName + " WIFI-MAC: " + wifiMacAddress);
+                            if (callback != null) {
+                                callback.onDeviceInfoAvailable(devName);
+                            }
+                        }
+
+                    }
+                });
+```
+
 This feature is integrated into the UI via ViewModel and LiveData, so the user is always kept up-to-date.
 
 For a broader WIFI P2P reference, visit https://developer.android.com/develop/connectivity/wifi/wifip2p
