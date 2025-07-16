@@ -118,6 +118,12 @@ Key architectural features include:
 
 ### 3. Consuming the overlay service with JavaScript
 
+  In this case only the Custom URI method can be leveraged to access the service. Browsers security features only allow URI redirections following up a user's interaction with the application. So, pressing a button is ok an will display the QRCode.
+
+But trying to achieve the same goal from an automated method (a timer or on windows events) leads to a navigation blocking.
+
+  <img width="576" height="98" alt="image" src="https://github.com/user-attachments/assets/283a903c-0c76-413b-9321-6a7bff63c59d" />
+
 
 ---
 
