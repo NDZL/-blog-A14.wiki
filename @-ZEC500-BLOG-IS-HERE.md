@@ -88,8 +88,8 @@ private Bitmap generateQrCode(String content) {
 ```
 In the standalone app, generated QR codes are simply displayed in the app’s UI, while in the overlay service, they are rendered in overlay windows visible atop all other apps.
 
-If you need to adjust the QRcode position on the screen, work on the activity/gfragment layout.
-For the QRcode size and color, the above code offer enough freedom degrees to set _width_ and _height_ and the pixel colors.
+If you need to adjust the QR code position on the screen, work on the activity/fragment layout.
+For the QR code size and color, the above code offers enough freedom degrees to set _width_ and _height_ and the pixel colors.
 
 ---
 
