@@ -120,13 +120,13 @@ Key architectural features include:
 
   In this case only the Custom URI method can be leveraged to access the service. Browsers security features only allow URI redirections following up a user's interaction with the application. So, pressing a button is ok an will display the QRCode.
 
-Here is code code linked to a button
+Here is code code linked to a button: it simply assigns the custom URI to a frame's _src_ field.
   
 <img width="664" height="266" alt="image" src="https://github.com/user-attachments/assets/20ce0291-e9fe-4049-91d9-eb9658f9bca3" />
 
 an its effect on a Zebra EM45 running Android 14 and Chrome v138
 
-<img width="587" height="509" alt="image" src="https://github.com/user-attachments/assets/d8d5cd72-2658-4766-ae18-f325e136a773" />
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/d8d5cd72-2658-4766-ae18-f325e136a773" />
 
 
 
