@@ -92,7 +92,14 @@ The `zec500-embedded-qrcode-standalone-fvm` module is a showcase of clean Androi
 
 ---
 
-### 4. Overlay Service Architecture
+
+
+
+## Key Features & Code Highlights for the _Overlay-QRCode_ case
+
+
+
+### 1. Overlay Service Architecture
 
 The `zec500-overlay-service` module is pivotal—it implements an Android foreground service capable of displaying overlay windows. The overlay app module demonstrates how to consume this service, making it easy to add overlay functionality to other projects.
 
@@ -104,22 +111,20 @@ Key architectural features include:
 
 ---
 
-### 5. Modern Android Patterns
-
-- **MVVM (Model-View-ViewModel)**: The standalone app cleanly separates logic and UI using ViewModel and LiveData.
-- **Jetpack Compose**: Used in overlay app for declarative, reactive UI.
-- **Kotlin & Java Interoperability**: Both languages are used across modules, showcasing integration patterns.
-
----
-
-
-## Key Features & Code Highlights for the _Overlay-QRCode_ case
-
-
+### 2. Consuming the overlay service with Kotlin
 
 
 ---
 
+### 3. Consuming the overlay service with JavaScript
+
+
+---
+
+### 4. Consuming the overlay service with Zebra Enterprise Browser (EB)
+
+
+---
 
 ## Usage Scenarios
 
