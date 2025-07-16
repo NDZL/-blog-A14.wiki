@@ -124,14 +124,18 @@ The `zec500-overlay-service` module is pivotal—it implements an Android foregr
 
 Key architectural features include:
 
-- **Extending the Service interface**: the `onStartCommand` method is designed to get invoked whenever a `startService` or `startForegroundService` is called with the proper intent setting.
-- ***Exposing an Intent API*: the intent sent to the service includes one or more Actions. At the time of writing this first blog's version (July 2025), the service sample code manages
+- **Extending the Service interface**: The `onStartCommand` method is designed to get invoked whenever a `startService` or `startForegroundService` is called with the proper intent setting.
+- **Exposing an Intent API**: The intent sent to the service includes one or more Actions. At the time of writing this first blog's version (July 2025), the service sample code manages
   - ACTION_SHOW_QR: to trigger the QR code pop up
   - ACTION_SET_CAPTION_TEXT: to set the a text below the QR code image
   - ACTION_HIDE_QR: to stop displaying the QR code
   - ACTION_SET_TRANSPARENT_BACKGROUND: to manage the QR code background
 
-The sample can, of course, be enriched with whatever API you need.
+  The sample can, of course, be enriched with whatever API you need.
+
+- **Exposing a Custom URI API**: This is another way to interact with the service; it is convenient for managing the calls in terms of URI resolution. For this, the service defines a proprietary schema `zec500://` and host `scan-to-pair`. You can adjust it working in the [service Manifest](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/AndroidManifest.xml).
+
+  Since the Custom URI definition requires an Activity to be started when the call matches the schema, a specific, _transparent_ activity [MITMActivity](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/java/com/zebra/zec500_overlay_service/MITMActivity.java) has been defined. In that file a list of API, similar to those offered via Intents, are defined.
 
 
 ---
