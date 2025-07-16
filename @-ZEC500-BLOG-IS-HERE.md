@@ -47,23 +47,6 @@ Later, when e.g. a fragment gets created, ensure the logic calls in a sequence t
 `requestDeviceInfo` offers the WIFI P2P Device Friendly Name in this way
 
 ```java
-public void requestDeviceInfo(Fragment fragment, DeviceInfoCallback callback) {
-    manager.requestDeviceInfo(channel, new WifiP2pManager.DeviceInfoListener() {
-        @Override
-        public void onDeviceInfoAvailable(WifiP2pDevice wifiP2pDevice) {
-            if (wifiP2pDevice != null) {
-                String wifiMacAddress = wifiP2pDevice.deviceAddress;
-                String devName = wifiP2pDevice.deviceName;
-                if (callback != null) callback.onDeviceInfoAvailable(devName);
-            }
-        }
-    });
-}
-```
-
-which can be consumed like this
-
-```java
                 manager.requestDeviceInfo(channel, new WifiP2pManager.DeviceInfoListener() {
                     @Override
                     public void onDeviceInfoAvailable(WifiP2pDevice wifiP2pDevice) {
