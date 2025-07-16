@@ -124,9 +124,15 @@ The `zec500-overlay-service` module is pivotal—it implements an Android foregr
 
 Key architectural features include:
 
-- **Notification Channels & Foreground Service**: Ensures overlays are persistent, user-aware, and comply with modern Android background execution policies.
-- **Overlay Permission Management**: Handles permissions needed for SYSTEM_ALERT_WINDOW overlays.
-- **Composable UI**: For overlay app consumers, Jetpack Compose enables rapid, modern UI development.
+- **Extending the Service interface**: the `onStartCommand` method is designed to get invoked whenever a `startService` or `startForegroundService` is called with the proper intent setting.
+- ***Exposing an Intent API*: the intent sent to the service includes one or more Actions. At the time of writing this first blog's version (July 2025), the service sample code manages
+  - ACTION_SHOW_QR: to trigger the QR code pop up
+  - ACTION_SET_CAPTION_TEXT: to set the a text below the QR code image
+  - ACTION_HIDE_QR: to stop displaying the QR code
+  - ACTION_SET_TRANSPARENT_BACKGROUND: to manage the QR code background
+
+The sample can, of course, be enriched with whatever API you need.
+
 
 ---
 
