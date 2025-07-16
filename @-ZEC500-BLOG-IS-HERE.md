@@ -99,6 +99,15 @@ The `zec500-embedded-qrcode-standalone-fvm` module is a showcase of clean Androi
 
 ---
 
+### 4. Standalone app screenshots
+
+This is how the QR code appears in the same fragment as the button that triggered its creation
+
+<img width="651" height="371" alt="image" src="https://github.com/user-attachments/assets/d832e72a-8726-48d9-b365-a76386816279" />
+
+This is a running video with the QR code printed on top of it. This is a typical use case for ZEC500: while in _standby_, it acts as a signage tool. At some point anyone with the proper device frames the QR code, and initiates a remote wireless screen casting.
+
+<img width="652" height="363" alt="image" src="https://github.com/user-attachments/assets/323a6c6a-09ef-42e6-87c7-d41684acf06b" />
 
 
 
