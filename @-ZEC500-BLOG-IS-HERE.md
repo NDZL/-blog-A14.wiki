@@ -135,7 +135,11 @@ Key architectural features include:
 
 - **Exposing a Custom URI API**: This is another way to interact with the service; it is convenient for managing the calls in terms of URI resolution. For this, the service defines a proprietary schema `zec500://` and host `scan-to-pair`. You can adjust it working in the [service Manifest](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/AndroidManifest.xml).
 
-  Since the Custom URI definition requires an Activity to be started when the call matches the schema, a specific, _transparent_ activity [MITMActivity](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/java/com/zebra/zec500_overlay_service/MITMActivity.java) has been defined. In that file a list of API, similar to those offered via Intents, are defined.
+  Since the Custom URI definition requires an Activity to be started when the call matches the schema, a specific, transparent activity [MITMActivity](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/java/com/zebra/zec500_overlay_service/MITMActivity.java) has been defined. That file defines a list of APIs similar to those offered via Intents.
+
+- **Managing the Overlay**: That requires the code to interact with the `windowManager` to add or remove the floating view, which contains the QR code. Note that the sample code makes the overlay semi-transparent and displaceable by dragging it. Also, note that the service needs to be granted the `Display over other apps` permission.
+
+- **WIFI P2P Management**: Refer to the standalone app for details.
 
 
 ---
