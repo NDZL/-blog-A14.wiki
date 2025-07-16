@@ -27,7 +27,7 @@ The repository is organized into two main branches, each targeting a specific us
 
   All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
----
+<br>
 
 ## Key Features & Code Highlights for the _Embedded-QRCode_ case
 
@@ -109,7 +109,7 @@ This is a running video with the QR code printed on top of it. This is a typical
 
 <img width="652" height="363" alt="image" src="https://github.com/user-attachments/assets/323a6c6a-09ef-42e6-87c7-d41684acf06b" />
 
-
+<br>
 
 ## Key Features & Code Highlights for the _Overlay-QRCode_ case
 
