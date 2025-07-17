@@ -200,6 +200,7 @@ But trying to achieve the same goal from an automated method (a timer or on wind
 
 ### 4. Consuming the overlay service with Zebra Enterprise Browser (EB)
 
+- >>> OUTSTANDING
 
 ---
 
