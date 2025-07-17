@@ -162,6 +162,14 @@ Key architectural features include:
     
         <img width="582" height="114" alt="image" src="https://github.com/user-attachments/assets/f6ac01b3-5425-4e9b-8232-6d23c42e6a86" />
 
+  - The same app is capable of invoking a service action through the Custom URI API set. Here is a code snippet for that
+    
+     <img width="803" height="139" alt="image" src="https://github.com/user-attachments/assets/c93edef3-9d89-48a5-8f49-c4d9ad500a55" />
+
+     Note that an _Activity_ is launched to resolve that URI. That activity then turns the request in terms of an Intent API call
+     
+     <img width="556" height="230" alt="image" src="https://github.com/user-attachments/assets/b60c42f4-9c6b-4e74-87e1-74c7a1609197" />
+
 
 ---
 
