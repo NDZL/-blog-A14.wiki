@@ -153,6 +153,15 @@ Key architectural features include:
 
 ### 2. Consuming the overlay service with Kotlin
 
+  The Kotlin overlay consumer is capable of leverage both service's API sets
+  - The Intent interface is used like this, when the required action is `ACTION_SHOW_QR`
+
+       <img width="544" height="213" alt="image" src="https://github.com/user-attachments/assets/e73e6158-c1e7-4e89-95e3-d692df12f3fc" />
+
+  - It is important to note that the consumer app also declares in its AndroidManifest.xml the intention to query an external service. This is mandatory starting API level 30.
+    
+    <img width="582" height="114" alt="image" src="https://github.com/user-attachments/assets/f6ac01b3-5425-4e9b-8232-6d23c42e6a86" />
+
 
 ---
 
