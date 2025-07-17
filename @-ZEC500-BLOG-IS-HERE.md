@@ -70,6 +70,8 @@ This feature is integrated into the UI via ViewModel and LiveData, so the user i
 
 For a broader WIFI P2P reference, visit https://developer.android.com/develop/connectivity/wifi/wifip2p
 
+Also, ensure you have applied the configuration that switches the WIFI P2P feature on. Zebra provides such a configuration as part of the solution deliverables. Google rules require that the P2P feature be disabled out of the box.
+
 ---
 
 ### 2. QR Code Generation
@@ -107,7 +109,7 @@ This is how the QR code appears in the same fragment as the button that triggere
 
 <img width="651" height="371" alt="image" src="https://github.com/user-attachments/assets/d832e72a-8726-48d9-b365-a76386816279" />
 
-This is a running video with the QR code printed on top of it. This is a typical use case for ZEC500: while in _standby_, it acts as a signage tool. At some point, anyone with the proper device frames the QR code and initiates a remote wireless screen casting.
+Below is a frame from a running video with the QR code printed on top of it. This is a typical use case for ZEC500: while in standby, it acts as a signage tool. At some point, anyone with the proper device frames the QR code and initiates a remote wireless screen casting.
 
 <img width="652" height="363" alt="image" src="https://github.com/user-attachments/assets/323a6c6a-09ef-42e6-87c7-d41684acf06b" />
 
