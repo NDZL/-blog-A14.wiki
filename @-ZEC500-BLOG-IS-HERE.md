@@ -26,6 +26,8 @@ The repository is organized into two main branches, each targeting a specific us
   A sample Kotlin consumer of the overlay service, demonstrating how to interact with and benefit from the overlay capabilities provided by the service module. Leverages both API sets exposed by the service.
   - **zec500-overlay-app-js**  
   A sample JavaScript consumer of the overlay service, exercising the Custom URI API.
+  - **zec500-overlay-app-eb**  
+  This item is still outstanding - work with the EB team is underway.
 
   All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
