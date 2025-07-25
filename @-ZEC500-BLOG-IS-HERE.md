@@ -210,29 +210,6 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ---
 
-## Usage Scenarios
-
-- **Standalone QR Code Generation**: If you simply want to display QR codes and device info, use the `zec500-embedded-qrcode-standalone-fvm` module.
-- **Advanced Overlay Use**: For persistent, global overlays (such as QR codes or device info shown over any app), use the `zec500-overlay-service` as your foundation. Extend or customize as needed, and see the overlay app for integration patterns.
-
----
-
-## Screenshots & UI
-
-Check the README for screenshots and UI examples that demonstrate both the standalone and overlay use cases.
-
----
-
-## Build & Dependencies
-
-The project is configured for recent Android SDKs, with up-to-date dependencies such as AndroidX, Jetpack Compose, and ZXing. Each module’s Gradle configuration ensures compatibility and smooth development:
-
-- Java 11–21 and Kotlin
-- Modern AndroidX libraries
-- Jetpack Compose (where applicable)
-
----
-
 ## Conclusion
 
 NDZL/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to build both standalone and overlay-driven Android apps featuring QR codes and device discovery. Whether you need a simple QR generator or a robust overlay service foundation, this repo is an excellent starting point.
