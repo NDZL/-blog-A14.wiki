@@ -200,7 +200,9 @@ But trying to achieve the same goal from an automated method (a timer or on wind
 
 ### 4. Consuming the overlay service with Zebra Enterprise Browser (EB)
 
-- If you found the JavaScript solution to be compact and easy to implement, you'll be surprised by EB's capabilities. With a one-codeline command, the connecting QR Code can be triggered! Here is how to do it:
+If you found the JavaScript solution to be compact and easily implementable, you'll be surprised by EB's capabilities: with a one-line command, the connecting QR Code can be triggered! 
+
+Here is how to :
 
 `<button onclick="EB.Intent.send({intentType: EB.Intent.START_ACTIVITY, action: 'android.intent.action.VIEW', categories: ['android.intent.category.BROWSABLE'],  uri:'zec500://scan-to-pair?SHOW_QR' })">Show QR Code via START ACTIVITY and CUSTOM URI</button>`
 
