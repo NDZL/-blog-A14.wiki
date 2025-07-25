@@ -175,7 +175,7 @@ Key architectural features include:
 
 ### 3. Consuming the overlay service with JavaScript
 
-  In this case only the Custom URI method can be leveraged to access the service. Browsers security features only allow URI redirections following up a user's interaction with the application. So, pressing a button is ok an will display the QRCode.
+  In this case, only the Custom URI method can be leveraged to access the service. Browser security features only allow URI redirections following a user's interaction with the application. So, pressing a button is ok and will display the QRCode.
 
 Here is code linked to a button: it simply assigns the custom URI to a frame's _src_ field. ([Full code here](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-app-js/zec500-pairingQrCode-CustomURI.html))
   
@@ -200,7 +200,11 @@ But trying to achieve the same goal from an automated method (a timer or on wind
 
 ### 4. Consuming the overlay service with Zebra Enterprise Browser (EB)
 
-- >>> OUTSTANDING
+- If you found the JavaScript solution to be compact and easy to implement, you'll be surprised by EB's capabilities. With a one-codeline command, the connecting QR Code can be triggered! Here is how to do it:
+
+`<button onclick="EB.Intent.send({intentType: EB.Intent.START_ACTIVITY, action: 'android.intent.action.VIEW', categories: ['android.intent.category.BROWSABLE'],  uri:'zec500://scan-to-pair?SHOW_QR' })">Show QR Code via START ACTIVITY and CUSTOM URI</button>`
+
+Such a solution leverages EB's capability to send Intents, and the fact that a specific _uri_ field is available. Also, note that a _start activity_ method is used, because - as explained in a previous paragraph - the service manages the custom Uri through a transparent Activity.
 
 ---
 
