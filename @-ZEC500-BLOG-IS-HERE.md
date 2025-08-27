@@ -17,7 +17,7 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 The repository is organized into two main branches, each targeting a specific use case:
 
   _THE EMBEDDED-QRCODE USE CASE_
-  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. Explore the details [here](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-embedded-qrcode-case).
+  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. Explore the details [here](https://github.com/ZebraDevs/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-embedded-qrcode-case).
 
   _THE OVERLAY-QRCODE USE CASE_
   - **zec500-overlay-service**  
@@ -29,7 +29,7 @@ The repository is organized into two main branches, each targeting a specific us
   - **zec500-overlay-app-eb**  
   On top of the JavaScript path, with Zebra Enterprise Browser, you can even leverage its powerful Intent feature to trigger the connection QR Code.
 
-  All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
+  All you need to know, [look here.](https://github.com/ZebraDevs/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
 <br>
 
@@ -137,9 +137,9 @@ Key architectural features include:
 
   The sample can, of course, be enriched with whatever API you need.
 
-- **Exposing a Custom URI API**: This is another way to interact with the service; it is convenient for managing the calls in terms of URI resolution. For this, the service defines a proprietary schema `zec500://` and host `scan-to-pair`. You can adjust it working in the [service Manifest](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/AndroidManifest.xml).
+- **Exposing a Custom URI API**: This is another way to interact with the service; it is convenient for managing the calls in terms of URI resolution. For this, the service defines a proprietary schema `zec500://` and host `scan-to-pair`. You can adjust it working in the [service Manifest](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/AndroidManifest.xml).
 
-  Since the Custom URI definition requires an Activity to be started when the call matches the schema, a specific, transparent activity [MITMActivity](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/java/com/zebra/zec500_overlay_service/MITMActivity.java) has been defined. That file defines a list of APIs similar to those offered via Intents.
+  Since the Custom URI definition requires an Activity to be started when the call matches the schema, a specific, transparent activity [MITMActivity](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-service/src/main/java/com/zebra/zec500_overlay_service/MITMActivity.java) has been defined. That file defines a list of APIs similar to those offered via Intents.
 
   For example:
     - This call `zec500://scan-to-pair?SHOW_QR&SET_CAPTION_TEXT=HelloChrome!` invokes the Overlay Service, commanding the QR code to be displayed and to use a specific string as the caption.
@@ -177,7 +177,7 @@ Key architectural features include:
 
   In this case, only the Custom URI method can be leveraged to access the service. Browser security features only allow URI redirections following a user's interaction with the application. So, pressing a button is ok and will display the QRCode.
 
-Here is code linked to a button: it simply assigns the custom URI to a frame's _src_ field. ([Full code here](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-app-js/zec500-pairingQrCode-CustomURI.html))
+Here is code linked to a button: it simply assigns the custom URI to a frame's _src_ field. ([Full code here](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp/blob/master/zec500-overlay-app-js/zec500-pairingQrCode-CustomURI.html))
   
 <img width="664" height="266" alt="image" src="https://github.com/user-attachments/assets/20ce0291-e9fe-4049-91d9-eb9658f9bca3" />
 
@@ -212,6 +212,6 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ## Conclusion
 
-NDZL/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to build both standalone and overlay-driven Android apps featuring QR codes and device discovery. Whether you need a simple QR generator or a robust overlay service foundation, this repo is an excellent starting point.
+ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to build both standalone and overlay-driven Android apps featuring QR codes and device discovery. Whether you need a simple QR generator or a robust overlay service foundation, this repo is an excellent starting point.
 
-**Explore the code:** [NDZL/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/NDZL/ZEC500-DEV-UG-SampleApp)
+**Explore the code:** [ZebraDevs/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
