@@ -210,6 +210,13 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ---
 
+## A note to developers about the display's orientation
+
+... link Devcon 2023 work
+... post pictures of external displays in landscape and portrait mode and how apps detected the orientation
+
+---
+
 ## Conclusion
 
 ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to build both standalone and overlay-driven Android apps featuring QR codes and device discovery. Whether you need a simple QR generator or a robust overlay service foundation, this repo is an excellent starting point.
