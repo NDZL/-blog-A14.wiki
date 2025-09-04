@@ -1,4 +1,4 @@
-# Deep Dive into the ZEC500 Developer's User Guide SampleApp: the wireless connection workflow (v1.0)
+# Deep Dive into the ZEC500 Developer's User Guide SampleApp: the wireless connection workflow
 
 Welcome, developers! In this article, we’ll explore the ZebraDevs/ZEC500-DEV-UG-SampleApp repository—a comprehensive sample project that demonstrates the easiness of integrating a ZEC500 connection workflow into your line of business application.
 
