@@ -210,9 +210,16 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ---
 
-## A note to developers about the display's size and orientation
+## About the display's size and orientation
 
   Refer to this piece [Developing for Large Screens / slide #10+](https://prod-www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)  to learn more about designing your application for different display sizes and orientations, after Google's recommendations.
+
+
+---
+
+## About using multiple displays
+
+Wireless Workstation Connect can be used in conjunction with ZEC500 and TD50. In this case, TD50 acts as a secondary display (refer to the ZEC500 documentation about how to connect it), and you can leverage it for use cases designed to split an application to work on two displays. You might find [my work on multiple displays](https://github.com/ZebraDevs/KC50-TD50-EXERCISER) useful. 
 
 ---
 
