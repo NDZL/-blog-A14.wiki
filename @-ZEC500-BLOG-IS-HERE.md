@@ -210,9 +210,9 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ---
 
-## A note to developers about the display's orientation
+## A note to developers about the display's size and orientation
 
-  Refer to this piece [Developing for Large Screens](https://prod-www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf) to learn more about designing your application for different display sizes and orientation, after Google's recommendations.
+  Refer to this piece [Developing for Large Screens / slide #10+](https://prod-www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)  to learn more about designing your application for different display sizes and orientations, after Google's recommendations.
 
 ---
 
