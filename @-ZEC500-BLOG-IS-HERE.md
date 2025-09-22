@@ -29,7 +29,7 @@ The repository is organized into two main branches, each targeting a specific us
   - **zec500-overlay-app-eb**  
   On top of the JavaScript path, with Zebra Enterprise Browser, you can even leverage its powerful Intent feature to trigger the connection QR Code.
 
-  All you need to know, [look here.](https://github.com/ZebraDevs/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
+  All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
 <br>
 
