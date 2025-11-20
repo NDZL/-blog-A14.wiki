@@ -228,3 +228,5 @@ Wireless Workstation Connect can be used in conjunction with ZEC500 and TD50. In
 ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to build both standalone and overlay-driven Android apps featuring QR codes and device discovery. Whether you need a simple QR generator or a robust overlay service foundation, this repo is an excellent starting point.
 
 **Explore the code:** [ZebraDevs/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
+
+v1.0
