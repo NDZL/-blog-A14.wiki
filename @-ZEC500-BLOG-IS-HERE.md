@@ -211,7 +211,7 @@ Such a solution leverages EB's capability to send Intents, and the fact that a s
 
 ## About the display size and orientation
 
-  Refer to this piece [Developing for Large Screens/slide #10+](https://prod-www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)  to learn more about designing your application for different display sizes and orientations, after Google's recommendations.
+  Refer to this piece [Developing for Large Screens/slide #10+](https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)  to learn more about designing your application for different display sizes and orientations, after Google's recommendations.
 
 
 ---
@@ -228,4 +228,4 @@ ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to buil
 
 **Explore the code:** [ZebraDevs/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
 
-v1.2
+v1.3
