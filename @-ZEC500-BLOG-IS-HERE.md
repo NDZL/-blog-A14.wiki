@@ -17,7 +17,7 @@ Before moving on and starting a code-level integration, I'd like to remind you w
 The repository is organized into two main branches, each targeting a specific use case:
 
   _THE EMBEDDED-QRCODE USE CASE_
-  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. Explore the details [here](#key-features--code-highlights-for-the-embedded-qrcode-case).
+  - **zec500-embedded-qrcode-standalone-fvm** is the reference module. It is a standalone app that generates and displays QR codes and demonstrates device-friendly name discovery. This module utilizes the Fragment + ViewModel architecture, LiveData, and does not use overlay windows. 
 
   _THE OVERLAY-QRCODE USE CASE_
   - **zec500-overlay-service**  
@@ -29,7 +29,6 @@ The repository is organized into two main branches, each targeting a specific us
   - **zec500-overlay-app-eb**  
   On top of the JavaScript path, with Zebra Enterprise Browser, you can even leverage its powerful Intent feature to trigger the connection QR Code.
 
-  All you need to know, [look here.](https://github.com/NDZL/-blog-A14/wiki/@-ZEC500-BLOG-IS-HERE#key-features--code-highlights-for-the-overlay-qrcode-case)
 
 <br>
 
@@ -229,4 +228,4 @@ ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to buil
 
 **Explore the code:** [ZebraDevs/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
 
-v1.1
+v1.2
