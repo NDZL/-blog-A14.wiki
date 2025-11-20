@@ -229,4 +229,4 @@ ZebraDevs/ZEC500-DEV-UG-SampleApp is a practical, modular example of how to buil
 
 **Explore the code:** [ZebraDevs/ZEC500-DEV-UG-SampleApp on GitHub](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
 
-v1.0
+v1.1
